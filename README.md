@@ -27,6 +27,8 @@ SOFTWARE.
 
 # Subprojects
 
+[Osprey](https://github.com/msiddalingaiah/Osprey), a browser-based electronic CAD tool, started here and now has its own repository.
+
 Several FPGA board examples based on [IceStorm](https://clifford.at/icestorm) open source tools are included. For example:
 
 * [ICEBlink40](https://www.latticesemi.com/iceblink40-hx1k)
