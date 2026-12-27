@@ -3,7 +3,7 @@
 Circuit studies: describe a circuit and a question, and get an answer with its evidence. This is
 the first piece, the solver: a Rust program run from the command line, with no dependencies.
 
-    kestrel osc examples/colpitts-20mhz.cir --at Y1
+    kestrel osc examples/Colpitts-20MHz.cir --at Y1
 
 It reads ordinary SPICE netlists and .model lines. `kestrel --help` lists every command.
 
