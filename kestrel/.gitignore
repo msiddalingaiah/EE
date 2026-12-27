@@ -1,3 +1,4 @@
 target/
 bin/
 *.csv
+!studies/**/*.csv

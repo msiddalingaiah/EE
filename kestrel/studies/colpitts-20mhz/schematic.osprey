@@ -1,0 +1,8911 @@
+{
+ "osprey": 1,
+ "project": {
+  "name": "colpitts-20mhz"
+ },
+ "library": {
+  "symbols": [
+   {
+    "id": "madhu/CAPACITOR-NP",
+    "description": "Non-polarized capacitor",
+    "graphics": [
+     {
+      "line": [
+       [
+        0,
+        2.54
+       ],
+       [
+        0,
+        2.032
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0.508
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       1.524,
+       2.921
+      ],
+      "size": 1.778,
+      "layer": "names"
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       1.524,
+       -2.159
+      ],
+      "size": 1.778,
+      "layer": "values"
+     },
+     {
+      "rect": [
+       [
+        -2.032,
+        0.508
+       ],
+       [
+        2.032,
+        1.016
+       ]
+      ],
+      "layer": "symbols"
+     },
+     {
+      "rect": [
+       [
+        -2.032,
+        1.524
+       ],
+       [
+        2.032,
+        2.032
+       ]
+      ],
+      "layer": "symbols"
+     }
+    ],
+    "pins": [
+     {
+      "name": "1",
+      "at": [
+       0,
+       5.08
+      ],
+      "rot": 270,
+      "length": "short",
+      "direction": "passive",
+      "visible": "none",
+      "swap": 1
+     },
+     {
+      "name": "2",
+      "at": [
+       0,
+       -2.54
+      ],
+      "rot": 90,
+      "length": "short",
+      "direction": "passive",
+      "visible": "none",
+      "swap": 1
+     }
+    ]
+   },
+   {
+    "id": "madhu/NPN",
+    "description": "NPN transistor",
+    "graphics": [
+     {
+      "line": [
+       [
+        2.54,
+        2.54
+       ],
+       [
+        0.508,
+        1.524
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        1.778,
+        -1.524
+       ],
+       [
+        2.54,
+        -2.54
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        2.54,
+        -2.54
+       ],
+       [
+        1.27,
+        -2.54
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        1.27,
+        -2.54
+       ],
+       [
+        1.778,
+        -1.524
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        1.54,
+        -2.04
+       ],
+       [
+        0.308,
+        -1.424
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        1.524,
+        -2.413
+       ],
+       [
+        2.286,
+        -2.413
+       ]
+      ],
+      "width": 0.254,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        2.286,
+        -2.413
+       ],
+       [
+        1.778,
+        -1.778
+       ]
+      ],
+      "width": 0.254,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        1.778,
+        -1.778
+       ],
+       [
+        1.524,
+        -2.286
+       ]
+      ],
+      "width": 0.254,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        1.524,
+        -2.286
+       ],
+       [
+        1.905,
+        -2.286
+       ]
+      ],
+      "width": 0.254,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        1.905,
+        -2.286
+       ],
+       [
+        1.778,
+        -2.032
+       ]
+      ],
+      "width": 0.254,
+      "layer": "symbols"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -10.16,
+       7.62
+      ],
+      "size": 1.778,
+      "layer": "names"
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -10.16,
+       5.08
+      ],
+      "size": 1.778,
+      "layer": "values"
+     },
+     {
+      "rect": [
+       [
+        -0.254,
+        -2.54
+       ],
+       [
+        0.508,
+        2.54
+       ]
+      ],
+      "layer": "symbols"
+     }
+    ],
+    "pins": [
+     {
+      "name": "B",
+      "at": [
+       -2.54,
+       0
+      ],
+      "length": "short",
+      "direction": "passive",
+      "visible": "none",
+      "swap": 1
+     },
+     {
+      "name": "E",
+      "at": [
+       2.54,
+       -5.08
+      ],
+      "rot": 90,
+      "length": "short",
+      "direction": "passive",
+      "visible": "none",
+      "swap": 3
+     },
+     {
+      "name": "C",
+      "at": [
+       2.54,
+       5.08
+      ],
+      "rot": 270,
+      "length": "short",
+      "direction": "passive",
+      "visible": "none",
+      "swap": 2
+     }
+    ]
+   },
+   {
+    "id": "madhu/Q",
+    "description": "Quartz crystal",
+    "graphics": [
+     {
+      "line": [
+       [
+        1.016,
+        0
+       ],
+       [
+        2.54,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        -2.54,
+        0
+       ],
+       [
+        -1.016,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        -0.381,
+        1.524
+       ],
+       [
+        -0.381,
+        -1.524
+       ]
+      ],
+      "width": 0.254,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        -0.381,
+        -1.524
+       ],
+       [
+        0.381,
+        -1.524
+       ]
+      ],
+      "width": 0.254,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        0.381,
+        -1.524
+       ],
+       [
+        0.381,
+        1.524
+       ]
+      ],
+      "width": 0.254,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        0.381,
+        1.524
+       ],
+       [
+        -0.381,
+        1.524
+       ]
+      ],
+      "width": 0.254,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        1.016,
+        1.778
+       ],
+       [
+        1.016,
+        -1.778
+       ]
+      ],
+      "width": 0.254,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        -1.016,
+        1.778
+       ],
+       [
+        -1.016,
+        -1.778
+       ]
+      ],
+      "width": 0.254,
+      "layer": "symbols"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       2.54,
+       1.016
+      ],
+      "size": 1.778,
+      "layer": "names"
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       2.54,
+       -2.54
+      ],
+      "size": 1.778,
+      "layer": "values"
+     },
+     {
+      "text": "1",
+      "at": [
+       -2.159,
+       -1.143
+      ],
+      "size": 0.8636,
+      "layer": "pins"
+     },
+     {
+      "text": "2",
+      "at": [
+       1.524,
+       -1.143
+      ],
+      "size": 0.8636,
+      "layer": "pins"
+     }
+    ],
+    "pins": [
+     {
+      "name": "2",
+      "at": [
+       2.54,
+       0
+      ],
+      "rot": 180,
+      "length": "point",
+      "direction": "passive",
+      "visible": "none",
+      "swap": 1
+     },
+     {
+      "name": "1",
+      "at": [
+       -2.54,
+       0
+      ],
+      "length": "point",
+      "direction": "passive",
+      "visible": "none",
+      "swap": 1
+     }
+    ]
+   },
+   {
+    "id": "madhu/RESISTOR",
+    "description": "Fixed resistor",
+    "graphics": [
+     {
+      "line": [
+       [
+        -2.54,
+        0
+       ],
+       [
+        -2.159,
+        1.016
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        -2.159,
+        1.016
+       ],
+       [
+        -1.524,
+        -1.016
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        -1.524,
+        -1.016
+       ],
+       [
+        -0.889,
+        1.016
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        -0.889,
+        1.016
+       ],
+       [
+        -0.254,
+        -1.016
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        -0.254,
+        -1.016
+       ],
+       [
+        0.381,
+        1.016
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        0.381,
+        1.016
+       ],
+       [
+        1.016,
+        -1.016
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        1.016,
+        -1.016
+       ],
+       [
+        1.651,
+        1.016
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        1.651,
+        1.016
+       ],
+       [
+        2.286,
+        -1.016
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        2.286,
+        -1.016
+       ],
+       [
+        2.54,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "symbols"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -3.81,
+       1.4986
+      ],
+      "size": 1.778,
+      "layer": "names"
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -3.81,
+       -3.302
+      ],
+      "size": 1.778,
+      "layer": "values"
+     }
+    ],
+    "pins": [
+     {
+      "name": "2",
+      "at": [
+       5.08,
+       0
+      ],
+      "rot": 180,
+      "length": "short",
+      "direction": "passive",
+      "visible": "none",
+      "swap": 1
+     },
+     {
+      "name": "1",
+      "at": [
+       -5.08,
+       0
+      ],
+      "length": "short",
+      "direction": "passive",
+      "visible": "none",
+      "swap": 1
+     }
+    ]
+   },
+   {
+    "id": "supply2/GND",
+    "eagle": {
+     "attrs": {
+      "urn": "urn:adsk.eagle:symbol:26990/1",
+      "library_version": "2"
+     }
+    },
+    "graphics": [
+     {
+      "line": [
+       [
+        -1.27,
+        0
+       ],
+       [
+        1.27,
+        0
+       ]
+      ],
+      "width": 0.254,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        1.27,
+        0
+       ],
+       [
+        0,
+        -1.27
+       ]
+      ],
+      "width": 0.254,
+      "layer": "symbols"
+     },
+     {
+      "line": [
+       [
+        0,
+        -1.27
+       ],
+       [
+        -1.27,
+        0
+       ]
+      ],
+      "width": 0.254,
+      "layer": "symbols"
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -1.905,
+       -3.175
+      ],
+      "size": 1.778,
+      "layer": "values"
+     }
+    ],
+    "pins": [
+     {
+      "name": "GND",
+      "at": [
+       0,
+       2.54
+      ],
+      "rot": 270,
+      "length": "short",
+      "direction": "supply",
+      "visible": "none"
+     }
+    ]
+   },
+   {
+    "id": "supply2/VCC",
+    "eagle": {
+     "attrs": {
+      "urn": "urn:adsk.eagle:symbol:26997/1",
+      "library_version": "2"
+     }
+    },
+    "graphics": [
+     {
+      "circle": [
+       0,
+       1.27
+      ],
+      "radius": 1.27,
+      "width": 0.254,
+      "layer": "symbols"
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -1.905,
+       3.175
+      ],
+      "size": 1.778,
+      "layer": "values"
+     }
+    ],
+    "pins": [
+     {
+      "name": "VCC",
+      "at": [
+       0,
+       -2.54
+      ],
+      "rot": 90,
+      "length": "short",
+      "direction": "supply",
+      "visible": "none"
+     }
+    ]
+   }
+  ],
+  "footprints": [
+   {
+    "id": "madhu/0402-RES",
+    "description": "<b>CAPACITOR</b><p>\nchip",
+    "graphics": [
+     {
+      "line": [
+       [
+        -0.245,
+        0.224
+       ],
+       [
+        0.245,
+        0.224
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        0.245,
+        -0.224
+       ],
+       [
+        -0.245,
+        -0.224
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -1.473,
+        0.483
+       ],
+       [
+        1.473,
+        0.483
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        1.473,
+        0.483
+       ],
+       [
+        1.473,
+        -0.483
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        1.473,
+        -0.483
+       ],
+       [
+        -1.473,
+        -0.483
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        -1.473,
+        -0.483
+       ],
+       [
+        -1.473,
+        0.483
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -0.889,
+       0.6985
+      ],
+      "size": 0.4064,
+      "layer": "names.top"
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -1.0795,
+       -1.143
+      ],
+      "size": 0.4064,
+      "layer": "silk.top"
+     },
+     {
+      "rect": [
+       [
+        -0.554,
+        -0.3048
+       ],
+       [
+        -0.254,
+        0.2951
+       ]
+      ],
+      "layer": "fab.top"
+     },
+     {
+      "rect": [
+       [
+        0.2588,
+        -0.3048
+       ],
+       [
+        0.5588,
+        0.2951
+       ]
+      ],
+      "layer": "fab.top"
+     },
+     {
+      "rect": [
+       [
+        -0.1999,
+        -0.3
+       ],
+       [
+        0.1999,
+        0.3
+       ]
+      ],
+      "layer": "glue.top"
+     },
+     {
+      "rect": [
+       [
+        -0.2032,
+        -0.3556
+       ],
+       [
+        0.2032,
+        0.3556
+       ]
+      ],
+      "layer": "silk.top"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "smd": [
+       0.7,
+       0.9
+      ],
+      "at": [
+       -0.65,
+       0
+      ]
+     },
+     {
+      "name": "2",
+      "smd": [
+       0.7,
+       0.9
+      ],
+      "at": [
+       0.65,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "id": "madhu/0603-CAP",
+    "description": "0603 SMT",
+    "graphics": [
+     {
+      "line": [
+       [
+        -1.473,
+        0.983
+       ],
+       [
+        1.473,
+        0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        1.473,
+        0.983
+       ],
+       [
+        1.473,
+        -0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        1.473,
+        -0.983
+       ],
+       [
+        -1.473,
+        -0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        -1.473,
+        -0.983
+       ],
+       [
+        -1.473,
+        0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        -0.356,
+        0.432
+       ],
+       [
+        0.356,
+        0.432
+       ]
+      ],
+      "width": 0.1016,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.356,
+        -0.419
+       ],
+       [
+        0.356,
+        -0.419
+       ]
+      ],
+      "width": 0.1016,
+      "layer": "silk.top"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -0.889,
+       0.762
+      ],
+      "size": 0.4064,
+      "layer": "names.top",
+      "font": "vector"
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -1.016,
+       -1.143
+      ],
+      "size": 0.4064,
+      "layer": "silk.top",
+      "font": "vector"
+     },
+     {
+      "rect": [
+       [
+        -0.2286,
+        -0.381
+       ],
+       [
+        0.2286,
+        0.381
+       ]
+      ],
+      "layer": "silk.top"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "smd": [
+       1.1,
+       1
+      ],
+      "at": [
+       -0.85,
+       0
+      ]
+     },
+     {
+      "name": "2",
+      "smd": [
+       1.1,
+       1
+      ],
+      "at": [
+       0.85,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "id": "madhu/0603-RES",
+    "description": "0603 SMT",
+    "graphics": [
+     {
+      "line": [
+       [
+        -1.473,
+        0.983
+       ],
+       [
+        1.473,
+        0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        1.473,
+        0.983
+       ],
+       [
+        1.473,
+        -0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        1.473,
+        -0.983
+       ],
+       [
+        -1.473,
+        -0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        -1.473,
+        -0.983
+       ],
+       [
+        -1.473,
+        0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        -0.356,
+        0.432
+       ],
+       [
+        0.356,
+        0.432
+       ]
+      ],
+      "width": 0.1016,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.356,
+        -0.419
+       ],
+       [
+        0.356,
+        -0.419
+       ]
+      ],
+      "width": 0.1016,
+      "layer": "silk.top"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -0.889,
+       0.762
+      ],
+      "size": 0.4064,
+      "layer": "names.top",
+      "font": "vector"
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -1.016,
+       -1.143
+      ],
+      "size": 0.4064,
+      "layer": "silk.top",
+      "font": "vector"
+     },
+     {
+      "rect": [
+       [
+        -0.2286,
+        -0.381
+       ],
+       [
+        0.2286,
+        0.381
+       ]
+      ],
+      "layer": "silk.top"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "smd": [
+       1.1,
+       1
+      ],
+      "at": [
+       -0.85,
+       0
+      ]
+     },
+     {
+      "name": "2",
+      "smd": [
+       1.1,
+       1
+      ],
+      "at": [
+       0.85,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "id": "madhu/0805",
+    "description": "0805 SMT",
+    "graphics": [
+     {
+      "text": ">NAME",
+      "at": [
+       1.9685,
+       -0.889
+      ],
+      "rot": 90,
+      "size": 0.6096,
+      "layer": "names.top"
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       0.127,
+       -1.016
+      ],
+      "rot": 90,
+      "size": 0.6096,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -1.524,
+        -0.3
+       ],
+       [
+        -1.524,
+        0.3
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "silk.top"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "smd": [
+       0.8,
+       1.2
+      ],
+      "at": [
+       -0.9,
+       0
+      ]
+     },
+     {
+      "name": "2",
+      "smd": [
+       0.8,
+       1.2
+      ],
+      "at": [
+       0.9,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "id": "madhu/1206",
+    "description": "1206 SMT",
+    "graphics": [
+     {
+      "line": [
+       [
+        -2.473,
+        0.983
+       ],
+       [
+        2.473,
+        0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        2.473,
+        -0.983
+       ],
+       [
+        -2.473,
+        -0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        -2.473,
+        -0.983
+       ],
+       [
+        -2.473,
+        0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        2.473,
+        0.983
+       ],
+       [
+        2.473,
+        -0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        -0.965,
+        0.787
+       ],
+       [
+        0.965,
+        0.787
+       ]
+      ],
+      "width": 0.1016,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -0.965,
+        -0.787
+       ],
+       [
+        0.965,
+        -0.787
+       ]
+      ],
+      "width": 0.1016,
+      "layer": "fab.top"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       3.302,
+       -1.27
+      ],
+      "rot": 90,
+      "size": 0.6096,
+      "layer": "names.top"
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       0.254,
+       -1.524
+      ],
+      "rot": 90,
+      "size": 0.6096,
+      "layer": "silk.top"
+     },
+     {
+      "rect": [
+       [
+        -1.7018,
+        -0.8509
+       ],
+       [
+        -0.9517,
+        0.8491
+       ]
+      ],
+      "layer": "fab.top"
+     },
+     {
+      "rect": [
+       [
+        0.9517,
+        -0.8491
+       ],
+       [
+        1.7018,
+        0.8509
+       ]
+      ],
+      "layer": "fab.top"
+     },
+     {
+      "rect": [
+       [
+        -0.1999,
+        -0.4001
+       ],
+       [
+        0.1999,
+        0.4001
+       ]
+      ],
+      "layer": "glue.top"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "smd": [
+       1.6,
+       1.8
+      ],
+      "at": [
+       -1.4,
+       0
+      ]
+     },
+     {
+      "name": "2",
+      "smd": [
+       1.6,
+       1.8
+      ],
+      "at": [
+       1.4,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "id": "madhu/AXIAL-0.3",
+    "description": "0.3\" pads",
+    "graphics": [
+     {
+      "line": [
+       [
+        -2.54,
+        0.762
+       ],
+       [
+        2.54,
+        0.762
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        2.54,
+        0.762
+       ],
+       [
+        2.54,
+        0
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        2.54,
+        0
+       ],
+       [
+        2.54,
+        -0.762
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        2.54,
+        -0.762
+       ],
+       [
+        -2.54,
+        -0.762
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -2.54,
+        -0.762
+       ],
+       [
+        -2.54,
+        0
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -2.54,
+        0
+       ],
+       [
+        -2.54,
+        0.762
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        2.54,
+        0
+       ],
+       [
+        2.794,
+        0
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -2.54,
+        0
+       ],
+       [
+        -2.794,
+        0
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "text": ">Name",
+      "at": [
+       -2.54,
+       1.27
+      ],
+      "size": 0.4064,
+      "layer": "names.top",
+      "font": "vector"
+     },
+     {
+      "text": ">Value",
+      "at": [
+       -2.032,
+       -0.381
+      ],
+      "size": 1.016,
+      "layer": "silk.top",
+      "ratio": 15
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "at": [
+       -3.81,
+       0
+      ],
+      "drill": 0.8128
+     },
+     {
+      "name": "2",
+      "at": [
+       3.81,
+       0
+      ],
+      "drill": 0.8128
+     }
+    ]
+   },
+   {
+    "id": "madhu/AXIAL-0.4",
+    "description": "1/4W Resistor, 0.4\" wide",
+    "graphics": [
+     {
+      "line": [
+       [
+        -3.15,
+        -1.2
+       ],
+       [
+        -3.15,
+        1.2
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -3.15,
+        1.2
+       ],
+       [
+        3.15,
+        1.2
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        3.15,
+        1.2
+       ],
+       [
+        3.15,
+        -1.2
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        3.15,
+        -1.2
+       ],
+       [
+        -3.15,
+        -1.2
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       0.762,
+       -0.381
+      ],
+      "size": 0.8128,
+      "layer": "names.top",
+      "ratio": 15
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -2.794,
+       -0.381
+      ],
+      "size": 0.8128,
+      "layer": "names.top",
+      "ratio": 15
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "at": [
+       -5.08,
+       0
+      ],
+      "drill": 0.9,
+      "diameter": 1.8796
+     },
+     {
+      "name": "2",
+      "at": [
+       5.08,
+       0
+      ],
+      "drill": 0.9,
+      "diameter": 1.8796
+     }
+    ]
+   },
+   {
+    "id": "madhu/AXIAL-0.5",
+    "description": "1/2W Resistor, 0.5\" wide",
+    "graphics": [
+     {
+      "line": [
+       [
+        -4.5,
+        -1.65
+       ],
+       [
+        -4.5,
+        1.65
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -4.5,
+        1.65
+       ],
+       [
+        4.5,
+        1.65
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        4.5,
+        1.65
+       ],
+       [
+        4.5,
+        -1.65
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        4.5,
+        -1.65
+       ],
+       [
+        -4.5,
+        -1.65
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "text": ">Name",
+      "at": [
+       -3.683,
+       0.381
+      ],
+      "size": 0.8128,
+      "layer": "names.top",
+      "ratio": 15
+     },
+     {
+      "text": ">Value",
+      "at": [
+       -3.81,
+       -1.143
+      ],
+      "size": 0.8128,
+      "layer": "silk.top",
+      "ratio": 15
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "at": [
+       -6.35,
+       0
+      ],
+      "drill": 0.9,
+      "diameter": 1.8796
+     },
+     {
+      "name": "2",
+      "at": [
+       6.35,
+       0
+      ],
+      "drill": 0.9,
+      "diameter": 1.8796
+     }
+    ]
+   },
+   {
+    "id": "madhu/AXIAL-0.6",
+    "description": "1W Resistor, 0.6\" wide",
+    "graphics": [
+     {
+      "line": [
+       [
+        -5.75,
+        -2.25
+       ],
+       [
+        -5.75,
+        2.25
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -5.75,
+        2.25
+       ],
+       [
+        5.75,
+        2.25
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        5.75,
+        2.25
+       ],
+       [
+        5.75,
+        -2.25
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        5.75,
+        -2.25
+       ],
+       [
+        -5.75,
+        -2.25
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "text": ">Name",
+      "at": [
+       -4.064,
+       0
+      ],
+      "size": 0.8128,
+      "layer": "names.top",
+      "ratio": 15
+     },
+     {
+      "text": ">Value",
+      "at": [
+       -4.064,
+       -1.651
+      ],
+      "size": 0.8128,
+      "layer": "silk.top",
+      "ratio": 15
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "at": [
+       -7.62,
+       0
+      ],
+      "drill": 1.2,
+      "diameter": 1.8796
+     },
+     {
+      "name": "2",
+      "at": [
+       7.62,
+       0
+      ],
+      "drill": 1.2,
+      "diameter": 1.8796
+     }
+    ]
+   },
+   {
+    "id": "madhu/AXIAL-0.8",
+    "description": "2W Resistor, 0.8\" wide",
+    "graphics": [
+     {
+      "line": [
+       [
+        -7.75,
+        -2.5
+       ],
+       [
+        -7.75,
+        2.5
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -7.75,
+        2.5
+       ],
+       [
+        7.75,
+        2.5
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        7.75,
+        2.5
+       ],
+       [
+        7.75,
+        -2.5
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        7.75,
+        -2.5
+       ],
+       [
+        -7.75,
+        -2.5
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "text": ">Name",
+      "at": [
+       -5.969,
+       0
+      ],
+      "size": 0.8128,
+      "layer": "names.top",
+      "ratio": 15
+     },
+     {
+      "text": ">Value",
+      "at": [
+       -5.969,
+       -1.651
+      ],
+      "size": 0.8128,
+      "layer": "silk.top",
+      "ratio": 15
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "at": [
+       -10.16,
+       0
+      ],
+      "drill": 1.2,
+      "diameter": 1.8796
+     },
+     {
+      "name": "2",
+      "at": [
+       10.16,
+       0
+      ],
+      "drill": 1.2,
+      "diameter": 1.8796
+     }
+    ]
+   },
+   {
+    "id": "madhu/C1206",
+    "description": "<b>CAPACITOR</b>",
+    "graphics": [
+     {
+      "line": [
+       [
+        -2.473,
+        0.983
+       ],
+       [
+        2.473,
+        0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        2.473,
+        -0.983
+       ],
+       [
+        -2.473,
+        -0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        -2.473,
+        -0.983
+       ],
+       [
+        -2.473,
+        0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        2.473,
+        0.983
+       ],
+       [
+        2.473,
+        -0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        -0.965,
+        0.787
+       ],
+       [
+        0.965,
+        0.787
+       ]
+      ],
+      "width": 0.1016,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -0.965,
+        -0.787
+       ],
+       [
+        0.965,
+        -0.787
+       ]
+      ],
+      "width": 0.1016,
+      "layer": "fab.top"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -1.27,
+       1.27
+      ],
+      "size": 0.6096,
+      "layer": "names.top"
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -1.27,
+       -1.905
+      ],
+      "size": 0.6096,
+      "layer": "values.top"
+     },
+     {
+      "rect": [
+       [
+        -1.7018,
+        -0.8509
+       ],
+       [
+        -0.9517,
+        0.8491
+       ]
+      ],
+      "layer": "fab.top"
+     },
+     {
+      "rect": [
+       [
+        0.9517,
+        -0.8491
+       ],
+       [
+        1.7018,
+        0.8509
+       ]
+      ],
+      "layer": "fab.top"
+     },
+     {
+      "rect": [
+       [
+        -0.1999,
+        -0.4001
+       ],
+       [
+        0.1999,
+        0.4001
+       ]
+      ],
+      "layer": "glue.top"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "smd": [
+       1.6,
+       1.8
+      ],
+      "at": [
+       -1.4,
+       0
+      ]
+     },
+     {
+      "name": "2",
+      "smd": [
+       1.6,
+       1.8
+      ],
+      "at": [
+       1.4,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "id": "madhu/CAP-0.1",
+    "description": "0.1\" spacing",
+    "graphics": [
+     {
+      "line": [
+       [
+        -1.27,
+        -0.371975
+       ],
+       [
+        -1.27,
+        0.371975
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -1.27,
+        0.371975
+       ],
+       [
+        -0.371975,
+        1.27
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        -0.371975,
+        1.27
+       ],
+       [
+        2.911975,
+        1.27
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        2.911975,
+        1.27
+       ],
+       [
+        3.81,
+        0.371975
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        3.81,
+        0.371975
+       ],
+       [
+        3.81,
+        -0.371975
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        3.81,
+        -0.371975
+       ],
+       [
+        2.911975,
+        -1.27
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        2.911975,
+        -1.27
+       ],
+       [
+        -0.371975,
+        -1.27
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.371975,
+        -1.27
+       ],
+       [
+        -1.27,
+        -0.371975
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "text": ">Name",
+      "at": [
+       0.508,
+       1.905
+      ],
+      "size": 0.6096,
+      "layer": "names.top"
+     },
+     {
+      "text": ">Value",
+      "at": [
+       0.254,
+       -2.159
+      ],
+      "size": 0.6096,
+      "layer": "values.top"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "at": [
+       0,
+       0
+      ],
+      "drill": 0.8128
+     },
+     {
+      "name": "2",
+      "at": [
+       2.54,
+       0
+      ],
+      "drill": 0.8128
+     }
+    ]
+   },
+   {
+    "id": "madhu/CAP-0.2",
+    "description": "0.2\" spacing",
+    "graphics": [
+     {
+      "line": [
+       [
+        -3.81,
+        0.371975
+       ],
+       [
+        -3.81,
+        -0.371975
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -3.81,
+        -0.371975
+       ],
+       [
+        -2.911975,
+        -1.27
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top",
+      "curve": 90
+     },
+     {
+      "line": [
+       [
+        3.81,
+        0.371975
+       ],
+       [
+        3.81,
+        -0.371975
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        3.81,
+        -0.371975
+       ],
+       [
+        2.911975,
+        -1.27
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        2.911975,
+        -1.27
+       ],
+       [
+        -2.911975,
+        -1.27
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -3.81,
+        0.371975
+       ],
+       [
+        -2.911975,
+        1.27
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        -2.911975,
+        1.27
+       ],
+       [
+        2.911975,
+        1.27
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        2.911975,
+        1.27
+       ],
+       [
+        3.81,
+        0.371975
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -1.397,
+       0.254
+      ],
+      "size": 0.8128,
+      "layer": "names.top"
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -1.397,
+       -0.889
+      ],
+      "size": 0.8128,
+      "layer": "names.top"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "at": [
+       -2.5,
+       0
+      ],
+      "drill": 0.8128
+     },
+     {
+      "name": "2",
+      "at": [
+       2.5,
+       0
+      ],
+      "drill": 0.8128
+     }
+    ]
+   },
+   {
+    "id": "madhu/CAP-0.3",
+    "description": "0.3\" spacing",
+    "graphics": [
+     {
+      "line": [
+       [
+        -5.08,
+        0.371975
+       ],
+       [
+        -5.08,
+        -0.371975
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -5.08,
+        -0.371975
+       ],
+       [
+        -4.064,
+        -1.27
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top",
+      "curve": 90
+     },
+     {
+      "line": [
+       [
+        5.08,
+        0.371975
+       ],
+       [
+        5.08,
+        -0.371975
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        5.08,
+        -0.371975
+       ],
+       [
+        4.064,
+        -1.27
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        4.064,
+        -1.27
+       ],
+       [
+        -4.064,
+        -1.27
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -5.08,
+        0.371975
+       ],
+       [
+        -4.064,
+        1.27
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        -4.064,
+        1.27
+       ],
+       [
+        4.064,
+        1.27
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        4.064,
+        1.27
+       ],
+       [
+        5.08,
+        0.371975
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "text": ">Name",
+      "at": [
+       -1.397,
+       0.254
+      ],
+      "size": 0.8128,
+      "layer": "names.top"
+     },
+     {
+      "text": ">Value",
+      "at": [
+       -1.397,
+       -0.889
+      ],
+      "size": 0.8128,
+      "layer": "values.top"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "at": [
+       -3.77,
+       0
+      ],
+      "drill": 0.8128
+     },
+     {
+      "name": "2",
+      "at": [
+       3.77,
+       0
+      ],
+      "drill": 0.8128
+     }
+    ]
+   },
+   {
+    "id": "madhu/FC-135",
+    "description": "Epson kHz range crystal\nhttps://support.epson.biz/td/api/doc_check.php?dl=brief_FC-135&lang=en",
+    "graphics": [
+     {
+      "line": [
+       [
+        -1.8,
+        0.983
+       ],
+       [
+        1.8,
+        0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        1.8,
+        -0.983
+       ],
+       [
+        -1.8,
+        -0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        -1.8,
+        -0.983
+       ],
+       [
+        -1.8,
+        0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        1.8,
+        0.983
+       ],
+       [
+        1.8,
+        -0.983
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "keepout.top"
+     },
+     {
+      "line": [
+       [
+        -0.965,
+        0.787
+       ],
+       [
+        0.965,
+        0.787
+       ]
+      ],
+      "width": 0.1016,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -0.965,
+        -0.787
+       ],
+       [
+        0.965,
+        -0.787
+       ]
+      ],
+      "width": 0.1016,
+      "layer": "fab.top"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -1.27,
+       1.143
+      ],
+      "size": 0.6096,
+      "layer": "names.top"
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -1.27,
+       -1.778
+      ],
+      "size": 0.6096,
+      "layer": "values.top"
+     },
+     {
+      "rect": [
+       [
+        -1.7018,
+        -0.8509
+       ],
+       [
+        -0.9517,
+        0.8491
+       ]
+      ],
+      "layer": "fab.top"
+     },
+     {
+      "rect": [
+       [
+        0.9517,
+        -0.8491
+       ],
+       [
+        1.7018,
+        0.8509
+       ]
+      ],
+      "layer": "fab.top"
+     },
+     {
+      "rect": [
+       [
+        -0.1999,
+        -0.4001
+       ],
+       [
+        0.1999,
+        0.4001
+       ]
+      ],
+      "layer": "glue.top"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "smd": [
+       1,
+       1.8
+      ],
+      "at": [
+       -1.25,
+       0
+      ]
+     },
+     {
+      "name": "2",
+      "smd": [
+       1,
+       1.8
+      ],
+      "at": [
+       1.25,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "id": "madhu/HC49/S",
+    "description": "<b>CRYSTAL</b>",
+    "graphics": [
+     {
+      "line": [
+       [
+        -3.048,
+        -2.159
+       ],
+       [
+        3.048,
+        -2.159
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -3.048,
+        2.159
+       ],
+       [
+        3.048,
+        2.159
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -3.048,
+        -1.651
+       ],
+       [
+        3.048,
+        -1.651
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        3.048,
+        1.651
+       ],
+       [
+        -3.048,
+        1.651
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.254,
+        0.762
+       ],
+       [
+        0.254,
+        0.762
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.254,
+        0.762
+       ],
+       [
+        0.254,
+        -0.762
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.254,
+        -0.762
+       ],
+       [
+        -0.254,
+        -0.762
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.254,
+        -0.762
+       ],
+       [
+        -0.254,
+        0.762
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.635,
+        0.762
+       ],
+       [
+        0.635,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.635,
+        0
+       ],
+       [
+        0.635,
+        -0.762
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.635,
+        0.762
+       ],
+       [
+        -0.635,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.635,
+        0
+       ],
+       [
+        -0.635,
+        -0.762
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.635,
+        0
+       ],
+       [
+        1.27,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.635,
+        0
+       ],
+       [
+        -1.27,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -3.048,
+        2.159
+       ],
+       [
+        -3.048,
+        -2.159
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "silk.top",
+      "curve": 180
+     },
+     {
+      "line": [
+       [
+        3.048,
+        -2.159
+       ],
+       [
+        3.048,
+        2.159
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "silk.top",
+      "curve": 180
+     },
+     {
+      "line": [
+       [
+        -3.048,
+        1.651
+       ],
+       [
+        -3.048,
+        -1.651
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": 180
+     },
+     {
+      "line": [
+       [
+        3.048,
+        -1.651
+       ],
+       [
+        3.048,
+        1.651
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": 180
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -5.08,
+       2.667
+      ],
+      "size": 1.27,
+      "layer": "names.top",
+      "ratio": 10
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -5.08,
+       -3.937
+      ],
+      "size": 1.27,
+      "layer": "values.top",
+      "ratio": 10
+     },
+     {
+      "rect": [
+       [
+        -4.445,
+        -2.54
+       ],
+       [
+        4.445,
+        2.54
+       ]
+      ],
+      "layer": "restrict.vias"
+     },
+     {
+      "rect": [
+       [
+        -5.08,
+        -1.905
+       ],
+       [
+        -4.445,
+        1.905
+       ]
+      ],
+      "layer": "restrict.vias"
+     },
+     {
+      "rect": [
+       [
+        -5.715,
+        -1.27
+       ],
+       [
+        -5.08,
+        1.27
+       ]
+      ],
+      "layer": "restrict.vias"
+     },
+     {
+      "rect": [
+       [
+        4.445,
+        -1.905
+       ],
+       [
+        5.08,
+        1.905
+       ]
+      ],
+      "layer": "restrict.vias"
+     },
+     {
+      "rect": [
+       [
+        5.08,
+        -1.27
+       ],
+       [
+        5.715,
+        1.27
+       ]
+      ],
+      "layer": "restrict.vias"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "at": [
+       -2.413,
+       0
+      ],
+      "drill": 0.8128
+     },
+     {
+      "name": "2",
+      "at": [
+       2.413,
+       0
+      ],
+      "drill": 0.8128
+     }
+    ]
+   },
+   {
+    "id": "madhu/HC49U-H",
+    "description": "<b>CRYSTAL</b>",
+    "graphics": [
+     {
+      "line": [
+       [
+        -5.08,
+        -3.175
+       ],
+       [
+        5.08,
+        -3.175
+       ]
+      ],
+      "width": 0.8128,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        4.445,
+        9.906
+       ],
+       [
+        -4.445,
+        9.906
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        4.445,
+        9.906
+       ],
+       [
+        5.08,
+        9.271
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        -5.08,
+        9.271
+       ],
+       [
+        -4.445,
+        9.906
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        -0.3302,
+        8.255
+       ],
+       [
+        -0.3302,
+        5.715
+       ]
+      ],
+      "width": 0.3048,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.3302,
+        5.715
+       ],
+       [
+        0.3048,
+        5.715
+       ]
+      ],
+      "width": 0.3048,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.3048,
+        5.715
+       ],
+       [
+        0.3048,
+        8.255
+       ]
+      ],
+      "width": 0.3048,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.3048,
+        8.255
+       ],
+       [
+        -0.3302,
+        8.255
+       ]
+      ],
+      "width": 0.3048,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.9398,
+        8.255
+       ],
+       [
+        0.9398,
+        6.985
+       ]
+      ],
+      "width": 0.3048,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.9398,
+        8.255
+       ],
+       [
+        -0.9398,
+        6.985
+       ]
+      ],
+      "width": 0.3048,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.9398,
+        6.985
+       ],
+       [
+        1.905,
+        6.985
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.9398,
+        6.985
+       ],
+       [
+        0.9398,
+        5.715
+       ]
+      ],
+      "width": 0.3048,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.9398,
+        6.985
+       ],
+       [
+        -1.905,
+        6.985
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.9398,
+        6.985
+       ],
+       [
+        -0.9398,
+        5.715
+       ]
+      ],
+      "width": 0.3048,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -2.413,
+        -3.302
+       ],
+       [
+        -2.413,
+        -5.08
+       ]
+      ],
+      "width": 0.6096,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        2.413,
+        -3.302
+       ],
+       [
+        2.413,
+        -5.08
+       ]
+      ],
+      "width": 0.6096,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        5.08,
+        -3.175
+       ],
+       [
+        5.08,
+        9.271
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -5.08,
+        9.271
+       ],
+       [
+        -5.08,
+        -3.175
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -5.461,
+       -1.397
+      ],
+      "rot": 90,
+      "size": 1.27,
+      "layer": "names.top",
+      "ratio": 10
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -2.54,
+       -2.032
+      ],
+      "rot": 90,
+      "size": 1.27,
+      "layer": "values.top",
+      "ratio": 10
+     },
+     {
+      "rect": [
+       [
+        -6.35,
+        -4.445
+       ],
+       [
+        6.35,
+        -1.905
+       ]
+      ],
+      "layer": "restrict.vias"
+     },
+     {
+      "rect": [
+       [
+        -5.715,
+        -1.905
+       ],
+       [
+        5.715,
+        10.795
+       ]
+      ],
+      "layer": "restrict.vias"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "at": [
+       -2.413,
+       -5.08
+      ],
+      "drill": 0.8128
+     },
+     {
+      "name": "2",
+      "at": [
+       2.413,
+       -5.08
+      ],
+      "drill": 0.8128
+     }
+    ]
+   },
+   {
+    "id": "madhu/HC49U-LM",
+    "description": "<b>CRYSTAL</b>",
+    "graphics": [
+     {
+      "line": [
+       [
+        -5.08,
+        -3.175
+       ],
+       [
+        5.08,
+        -3.175
+       ]
+      ],
+      "width": 0.8128,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        4.445,
+        9.906
+       ],
+       [
+        -4.445,
+        9.906
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        4.445,
+        9.906
+       ],
+       [
+        5.08,
+        9.271
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        -5.08,
+        9.271
+       ],
+       [
+        -4.445,
+        9.906
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        -4.572,
+        3.81
+       ],
+       [
+        4.572,
+        3.81
+       ]
+      ],
+      "width": 0.6096,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.3302,
+        8.255
+       ],
+       [
+        -0.3302,
+        5.715
+       ]
+      ],
+      "width": 0.3048,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.3302,
+        5.715
+       ],
+       [
+        0.3048,
+        5.715
+       ]
+      ],
+      "width": 0.3048,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.3048,
+        5.715
+       ],
+       [
+        0.3048,
+        8.255
+       ]
+      ],
+      "width": 0.3048,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.3048,
+        8.255
+       ],
+       [
+        -0.3302,
+        8.255
+       ]
+      ],
+      "width": 0.3048,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.9398,
+        8.255
+       ],
+       [
+        0.9398,
+        6.985
+       ]
+      ],
+      "width": 0.3048,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.9398,
+        8.255
+       ],
+       [
+        -0.9398,
+        6.985
+       ]
+      ],
+      "width": 0.3048,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.9398,
+        6.985
+       ],
+       [
+        2.54,
+        6.985
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.9398,
+        6.985
+       ],
+       [
+        0.9398,
+        5.715
+       ]
+      ],
+      "width": 0.3048,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.9398,
+        6.985
+       ],
+       [
+        -2.54,
+        6.985
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.9398,
+        6.985
+       ],
+       [
+        -0.9398,
+        5.715
+       ]
+      ],
+      "width": 0.3048,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -2.413,
+        -3.302
+       ],
+       [
+        -2.413,
+        -5.08
+       ]
+      ],
+      "width": 0.6096,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        2.413,
+        -3.302
+       ],
+       [
+        2.413,
+        -5.08
+       ]
+      ],
+      "width": 0.6096,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        5.08,
+        3.048
+       ],
+       [
+        5.08,
+        -3.175
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        5.08,
+        4.572
+       ],
+       [
+        5.08,
+        9.271
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        4.572,
+        3.81
+       ],
+       [
+        5.08,
+        3.81
+       ]
+      ],
+      "width": 0.6096,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        5.08,
+        3.81
+       ],
+       [
+        5.715,
+        3.81
+       ]
+      ],
+      "width": 0.6096,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        5.08,
+        3.81
+       ],
+       [
+        5.08,
+        3.048
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        5.08,
+        3.81
+       ],
+       [
+        5.08,
+        4.572
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -5.08,
+        3.175
+       ],
+       [
+        -5.08,
+        -3.175
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -5.08,
+        4.445
+       ],
+       [
+        -5.08,
+        9.271
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -4.699,
+        3.81
+       ],
+       [
+        -5.715,
+        3.81
+       ]
+      ],
+      "width": 0.6096,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -5.08,
+        4.445
+       ],
+       [
+        -5.08,
+        3.175
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -5.08,
+       10.414
+      ],
+      "size": 1.27,
+      "layer": "names.top",
+      "ratio": 10
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -4.572,
+       0
+      ],
+      "size": 1.27,
+      "layer": "values.top",
+      "ratio": 10
+     },
+     {
+      "rect": [
+       [
+        -5.715,
+        -5.08
+       ],
+       [
+        5.715,
+        10.795
+       ]
+      ],
+      "layer": "restrict.vias"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "at": [
+       -2.413,
+       -5.08
+      ],
+      "drill": 0.8128
+     },
+     {
+      "name": "2",
+      "at": [
+       2.413,
+       -5.08
+      ],
+      "drill": 0.8128
+     },
+     {
+      "name": "M",
+      "at": [
+       -5.715,
+       3.81
+      ],
+      "drill": 0.8128
+     },
+     {
+      "name": "M1",
+      "at": [
+       5.715,
+       3.81
+      ],
+      "drill": 0.8128
+     }
+    ]
+   },
+   {
+    "id": "madhu/HC49U-V",
+    "description": "<b>CRYSTAL</b>",
+    "graphics": [
+     {
+      "line": [
+       [
+        -2.921,
+        -2.286
+       ],
+       [
+        2.921,
+        -2.286
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -2.921,
+        2.286
+       ],
+       [
+        2.921,
+        2.286
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -2.921,
+        -1.778
+       ],
+       [
+        2.921,
+        -1.778
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        2.921,
+        1.778
+       ],
+       [
+        -2.921,
+        1.778
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        2.921,
+        1.778
+       ],
+       [
+        2.921,
+        -1.778
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": -180
+     },
+     {
+      "line": [
+       [
+        2.921,
+        2.286
+       ],
+       [
+        2.921,
+        -2.286
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "silk.top",
+      "curve": -180
+     },
+     {
+      "line": [
+       [
+        -2.921,
+        2.286
+       ],
+       [
+        -2.921,
+        -2.286
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "silk.top",
+      "curve": 180
+     },
+     {
+      "line": [
+       [
+        -2.921,
+        1.778
+       ],
+       [
+        -2.921,
+        -1.778
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": 180
+     },
+     {
+      "line": [
+       [
+        -0.254,
+        0.889
+       ],
+       [
+        0.254,
+        0.889
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.254,
+        0.889
+       ],
+       [
+        0.254,
+        -0.889
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.254,
+        -0.889
+       ],
+       [
+        -0.254,
+        -0.889
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.254,
+        -0.889
+       ],
+       [
+        -0.254,
+        0.889
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.635,
+        0.889
+       ],
+       [
+        0.635,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.635,
+        0
+       ],
+       [
+        0.635,
+        -0.889
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.635,
+        0.889
+       ],
+       [
+        -0.635,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.635,
+        0
+       ],
+       [
+        -0.635,
+        -0.889
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.635,
+        0
+       ],
+       [
+        1.27,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.635,
+        0
+       ],
+       [
+        -1.27,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -5.08,
+       2.921
+      ],
+      "size": 1.27,
+      "layer": "names.top",
+      "ratio": 10
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -5.08,
+       -4.191
+      ],
+      "size": 1.27,
+      "layer": "values.top",
+      "ratio": 10
+     },
+     {
+      "rect": [
+       [
+        -3.81,
+        -2.794
+       ],
+       [
+        3.81,
+        2.794
+       ]
+      ],
+      "layer": "restrict.vias"
+     },
+     {
+      "rect": [
+       [
+        -4.318,
+        -2.54
+       ],
+       [
+        -3.81,
+        2.54
+       ]
+      ],
+      "layer": "restrict.vias"
+     },
+     {
+      "rect": [
+       [
+        -4.826,
+        -2.286
+       ],
+       [
+        -4.318,
+        2.286
+       ]
+      ],
+      "layer": "restrict.vias"
+     },
+     {
+      "rect": [
+       [
+        -5.334,
+        -1.778
+       ],
+       [
+        -4.826,
+        1.778
+       ]
+      ],
+      "layer": "restrict.vias"
+     },
+     {
+      "rect": [
+       [
+        -5.588,
+        -1.27
+       ],
+       [
+        -5.334,
+        1.016
+       ]
+      ],
+      "layer": "restrict.vias"
+     },
+     {
+      "rect": [
+       [
+        3.81,
+        -2.54
+       ],
+       [
+        4.318,
+        2.54
+       ]
+      ],
+      "layer": "restrict.vias"
+     },
+     {
+      "rect": [
+       [
+        4.318,
+        -2.286
+       ],
+       [
+        4.826,
+        2.286
+       ]
+      ],
+      "layer": "restrict.vias"
+     },
+     {
+      "rect": [
+       [
+        4.826,
+        -1.778
+       ],
+       [
+        5.334,
+        1.778
+       ]
+      ],
+      "layer": "restrict.vias"
+     },
+     {
+      "rect": [
+       [
+        5.334,
+        -1.016
+       ],
+       [
+        5.588,
+        1.016
+       ]
+      ],
+      "layer": "restrict.vias"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "at": [
+       -2.413,
+       0
+      ],
+      "drill": 0.8128
+     },
+     {
+      "name": "2",
+      "at": [
+       2.413,
+       0
+      ],
+      "drill": 0.8128
+     }
+    ]
+   },
+   {
+    "id": "madhu/HC49UP",
+    "description": "<b>CRYSTAL</b>",
+    "graphics": [
+     {
+      "line": [
+       [
+        -5.1091,
+        1.143
+       ],
+       [
+        -3.429,
+        2.0321
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top",
+      "curve": -55.770993
+     },
+     {
+      "line": [
+       [
+        -5.715,
+        1.143
+       ],
+       [
+        -5.715,
+        2.159
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        3.429,
+        2.032
+       ],
+       [
+        5.1091,
+        1.143
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top",
+      "curve": -55.772485
+     },
+     {
+      "line": [
+       [
+        5.715,
+        1.143
+       ],
+       [
+        5.715,
+        2.159
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        3.429,
+        -1.27
+       ],
+       [
+        -3.429,
+        -1.27
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        3.429,
+        -2.032
+       ],
+       [
+        -3.429,
+        -2.032
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -3.429,
+        1.27
+       ],
+       [
+        3.429,
+        1.27
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        5.461,
+        -2.413
+       ],
+       [
+        -5.461,
+        -2.413
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        5.715,
+        -0.381
+       ],
+       [
+        6.477,
+        -0.381
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        5.715,
+        0.381
+       ],
+       [
+        6.477,
+        0.381
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        6.477,
+        -0.381
+       ],
+       [
+        6.477,
+        0.381
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        5.461,
+        -2.413
+       ],
+       [
+        5.715,
+        -2.159
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": 90
+     },
+     {
+      "line": [
+       [
+        5.715,
+        -1.143
+       ],
+       [
+        5.715,
+        1.143
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        5.715,
+        -2.159
+       ],
+       [
+        5.715,
+        -1.143
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        3.429,
+        -1.27
+       ],
+       [
+        3.9826,
+        -1.143
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top",
+      "curve": 25.842828
+     },
+     {
+      "line": [
+       [
+        3.429,
+        1.27
+       ],
+       [
+        3.9826,
+        1.143
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top",
+      "curve": -25.842828
+     },
+     {
+      "line": [
+       [
+        3.429,
+        -2.032
+       ],
+       [
+        5.109,
+        -1.1429
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top",
+      "curve": 55.771157
+     },
+     {
+      "line": [
+       [
+        3.9826,
+        -1.143
+       ],
+       [
+        3.9826,
+        1.143
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "fab.top",
+      "curve": 128.314524
+     },
+     {
+      "line": [
+       [
+        5.1091,
+        -1.143
+       ],
+       [
+        5.1091,
+        1.143
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "fab.top",
+      "curve": 68.456213
+     },
+     {
+      "line": [
+       [
+        -5.1091,
+        -1.143
+       ],
+       [
+        -3.429,
+        -2.032
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top",
+      "curve": 55.772485
+     },
+     {
+      "line": [
+       [
+        -3.9826,
+        -1.143
+       ],
+       [
+        -3.9826,
+        1.143
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "fab.top",
+      "curve": -128.314524
+     },
+     {
+      "line": [
+       [
+        -3.9826,
+        -1.143
+       ],
+       [
+        -3.429,
+        -1.27
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top",
+      "curve": 25.842828
+     },
+     {
+      "line": [
+       [
+        -3.9826,
+        1.143
+       ],
+       [
+        -3.429,
+        1.27
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top",
+      "curve": -25.842828
+     },
+     {
+      "line": [
+       [
+        -6.477,
+        -0.381
+       ],
+       [
+        -6.477,
+        0.381
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -5.1091,
+        -1.143
+       ],
+       [
+        -5.1091,
+        1.143
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "fab.top",
+      "curve": -68.456213
+     },
+     {
+      "line": [
+       [
+        -5.715,
+        -1.143
+       ],
+       [
+        -5.715,
+        -0.381
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -5.715,
+        -0.381
+       ],
+       [
+        -5.715,
+        0.381
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -5.715,
+        0.381
+       ],
+       [
+        -5.715,
+        1.143
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -5.715,
+        -2.159
+       ],
+       [
+        -5.715,
+        -1.143
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -5.715,
+        -2.159
+       ],
+       [
+        -5.461,
+        -2.413
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": 90
+     },
+     {
+      "line": [
+       [
+        -5.715,
+        -0.381
+       ],
+       [
+        -6.477,
+        -0.381
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -5.715,
+        0.381
+       ],
+       [
+        -6.477,
+        0.381
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -3.429,
+        2.032
+       ],
+       [
+        3.429,
+        2.032
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        5.461,
+        2.413
+       ],
+       [
+        -5.461,
+        2.413
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        5.461,
+        2.413
+       ],
+       [
+        5.715,
+        2.159
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        -5.715,
+        2.159
+       ],
+       [
+        -5.461,
+        2.413
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        -0.254,
+        0.635
+       ],
+       [
+        -0.254,
+        -0.635
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.254,
+        -0.635
+       ],
+       [
+        0.254,
+        -0.635
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.254,
+        -0.635
+       ],
+       [
+        0.254,
+        0.635
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.254,
+        0.635
+       ],
+       [
+        -0.254,
+        0.635
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.635,
+        0.635
+       ],
+       [
+        -0.635,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.635,
+        0
+       ],
+       [
+        -0.635,
+        -0.635
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.635,
+        0
+       ],
+       [
+        -1.016,
+        0
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.635,
+        0.635
+       ],
+       [
+        0.635,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.635,
+        0
+       ],
+       [
+        0.635,
+        -0.635
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.635,
+        0
+       ],
+       [
+        1.016,
+        0
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -5.715,
+       2.794
+      ],
+      "size": 1.27,
+      "layer": "names.top",
+      "ratio": 10
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -5.715,
+       -4.191
+      ],
+      "size": 1.27,
+      "layer": "values.top",
+      "ratio": 10
+     },
+     {
+      "rect": [
+       [
+        -6.604,
+        -3.048
+       ],
+       [
+        6.604,
+        3.048
+       ]
+      ],
+      "layer": "restrict.vias"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "smd": [
+       5.334,
+       1.9304
+      ],
+      "at": [
+       -4.826,
+       0
+      ]
+     },
+     {
+      "name": "2",
+      "smd": [
+       5.334,
+       1.9304
+      ],
+      "at": [
+       4.826,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "id": "madhu/SM49",
+    "description": "SMT crystal",
+    "graphics": [
+     {
+      "line": [
+       [
+        3.429,
+        -2.032
+       ],
+       [
+        5.109,
+        -1.1429
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top",
+      "curve": 55.771157
+     },
+     {
+      "line": [
+       [
+        5.715,
+        -1.143
+       ],
+       [
+        5.715,
+        -2.159
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -5.1091,
+        -1.143
+       ],
+       [
+        -3.429,
+        -2.032
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top",
+      "curve": 55.772485
+     },
+     {
+      "line": [
+       [
+        -5.715,
+        -1.143
+       ],
+       [
+        -5.715,
+        -2.159
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -3.429,
+        1.27
+       ],
+       [
+        3.429,
+        1.27
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -3.429,
+        2.032
+       ],
+       [
+        3.429,
+        2.032
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        3.429,
+        -1.27
+       ],
+       [
+        -3.429,
+        -1.27
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -5.461,
+        2.413
+       ],
+       [
+        5.461,
+        2.413
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -5.715,
+        0.381
+       ],
+       [
+        -6.477,
+        0.381
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -5.715,
+        -0.381
+       ],
+       [
+        -6.477,
+        -0.381
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -6.477,
+        0.381
+       ],
+       [
+        -6.477,
+        -0.381
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -5.715,
+        2.159
+       ],
+       [
+        -5.461,
+        2.413
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        -5.715,
+        1.143
+       ],
+       [
+        -5.715,
+        -1.143
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -5.715,
+        2.159
+       ],
+       [
+        -5.715,
+        1.143
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -3.9826,
+        1.143
+       ],
+       [
+        -3.429,
+        1.27
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top",
+      "curve": -25.842828
+     },
+     {
+      "line": [
+       [
+        -3.9826,
+        -1.143
+       ],
+       [
+        -3.429,
+        -1.27
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top",
+      "curve": 25.842828
+     },
+     {
+      "line": [
+       [
+        -5.1091,
+        1.143
+       ],
+       [
+        -3.429,
+        2.0321
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top",
+      "curve": -55.770993
+     },
+     {
+      "line": [
+       [
+        -3.9826,
+        1.143
+       ],
+       [
+        -3.9826,
+        -1.143
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "fab.top",
+      "curve": 128.314524
+     },
+     {
+      "line": [
+       [
+        -5.1091,
+        1.143
+       ],
+       [
+        -5.1091,
+        -1.143
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "fab.top",
+      "curve": 68.456213
+     },
+     {
+      "line": [
+       [
+        3.429,
+        2.032
+       ],
+       [
+        5.1091,
+        1.143
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top",
+      "curve": -55.772485
+     },
+     {
+      "line": [
+       [
+        3.9826,
+        1.143
+       ],
+       [
+        3.9826,
+        -1.143
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "fab.top",
+      "curve": -128.314524
+     },
+     {
+      "line": [
+       [
+        3.429,
+        1.27
+       ],
+       [
+        3.9826,
+        1.143
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top",
+      "curve": -25.842828
+     },
+     {
+      "line": [
+       [
+        3.429,
+        -1.27
+       ],
+       [
+        3.9826,
+        -1.143
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top",
+      "curve": 25.842828
+     },
+     {
+      "line": [
+       [
+        6.477,
+        0.381
+       ],
+       [
+        6.477,
+        -0.381
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        5.1091,
+        1.143
+       ],
+       [
+        5.1091,
+        -1.143
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "fab.top",
+      "curve": -68.456213
+     },
+     {
+      "line": [
+       [
+        5.715,
+        1.143
+       ],
+       [
+        5.715,
+        0.381
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        5.715,
+        0.381
+       ],
+       [
+        5.715,
+        -0.381
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        5.715,
+        -0.381
+       ],
+       [
+        5.715,
+        -1.143
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        5.715,
+        2.159
+       ],
+       [
+        5.715,
+        1.143
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        5.461,
+        2.413
+       ],
+       [
+        5.715,
+        2.159
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        5.715,
+        0.381
+       ],
+       [
+        6.477,
+        0.381
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        5.715,
+        -0.381
+       ],
+       [
+        6.477,
+        -0.381
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        3.429,
+        -2.032
+       ],
+       [
+        -3.429,
+        -2.032
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -5.461,
+        -2.413
+       ],
+       [
+        5.461,
+        -2.413
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -5.715,
+        -2.159
+       ],
+       [
+        -5.461,
+        -2.413
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": 90
+     },
+     {
+      "line": [
+       [
+        5.461,
+        -2.413
+       ],
+       [
+        5.715,
+        -2.159
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": 90
+     },
+     {
+      "line": [
+       [
+        -0.254,
+        0.635
+       ],
+       [
+        -0.254,
+        -0.635
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.254,
+        -0.635
+       ],
+       [
+        0.254,
+        -0.635
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.254,
+        -0.635
+       ],
+       [
+        0.254,
+        0.635
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.254,
+        0.635
+       ],
+       [
+        -0.254,
+        0.635
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.635,
+        0.635
+       ],
+       [
+        -0.635,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.635,
+        0
+       ],
+       [
+        -0.635,
+        -0.635
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.635,
+        0
+       ],
+       [
+        -1.143,
+        0
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.635,
+        0.635
+       ],
+       [
+        0.635,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.635,
+        0
+       ],
+       [
+        0.635,
+        -0.635
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.635,
+        0
+       ],
+       [
+        1.143,
+        0
+       ]
+      ],
+      "width": 0.0508,
+      "layer": "silk.top"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -5.715,
+       2.667
+      ],
+      "size": 1.27,
+      "layer": "names.top",
+      "ratio": 10
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -5.715,
+       -4.064
+      ],
+      "size": 1.27,
+      "layer": "values.top",
+      "ratio": 10
+     },
+     {
+      "rect": [
+       [
+        -6.604,
+        -2.54
+       ],
+       [
+        6.604,
+        2.794
+       ]
+      ],
+      "layer": "restrict.vias"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "smd": [
+       5.08,
+       1.778
+      ],
+      "at": [
+       -4.826,
+       0
+      ]
+     },
+     {
+      "name": "2",
+      "smd": [
+       5.08,
+       1.778
+      ],
+      "at": [
+       4.826,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "id": "madhu/TC26H",
+    "description": "<b>CRYSTAL</b>",
+    "graphics": [
+     {
+      "line": [
+       [
+        -0.889,
+        1.651
+       ],
+       [
+        0.889,
+        1.651
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.762,
+        7.747
+       ],
+       [
+        1.016,
+        7.493
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        -1.016,
+        7.493
+       ],
+       [
+        -0.762,
+        7.747
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        -0.762,
+        7.747
+       ],
+       [
+        0.762,
+        7.747
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.889,
+        1.651
+       ],
+       [
+        0.889,
+        2.032
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        1.016,
+        2.032
+       ],
+       [
+        1.016,
+        7.493
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.889,
+        1.651
+       ],
+       [
+        -0.889,
+        2.032
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -1.016,
+        2.032
+       ],
+       [
+        -0.889,
+        2.032
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -1.016,
+        2.032
+       ],
+       [
+        -1.016,
+        7.493
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.508,
+        0.762
+       ],
+       [
+        0.508,
+        1.143
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.508,
+        0.762
+       ],
+       [
+        -0.508,
+        1.27
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.635,
+        0.635
+       ],
+       [
+        1.27,
+        0
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -0.635,
+        0.635
+       ],
+       [
+        -1.27,
+        0
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -0.508,
+        4.953
+       ],
+       [
+        -0.508,
+        4.572
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.508,
+        4.572
+       ],
+       [
+        -0.508,
+        4.572
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.508,
+        4.572
+       ],
+       [
+        0.508,
+        4.953
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.508,
+        4.953
+       ],
+       [
+        0.508,
+        4.953
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.508,
+        5.334
+       ],
+       [
+        0,
+        5.334
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.508,
+        4.191
+       ],
+       [
+        0,
+        4.191
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0,
+        4.191
+       ],
+       [
+        0,
+        3.683
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0,
+        4.191
+       ],
+       [
+        0.508,
+        4.191
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0,
+        5.334
+       ],
+       [
+        0,
+        5.842
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0,
+        5.334
+       ],
+       [
+        0.508,
+        5.334
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        1.016,
+        2.032
+       ],
+       [
+        0.889,
+        2.032
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.889,
+        2.032
+       ],
+       [
+        -0.889,
+        2.032
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -1.397,
+       2.032
+      ],
+      "rot": 90,
+      "size": 1.27,
+      "layer": "names.top",
+      "ratio": 10
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       2.667,
+       2.032
+      ],
+      "rot": 90,
+      "size": 1.27,
+      "layer": "values.top",
+      "ratio": 10
+     },
+     {
+      "rect": [
+       [
+        0.3048,
+        1.016
+       ],
+       [
+        0.7112,
+        1.6002
+       ]
+      ],
+      "layer": "silk.top"
+     },
+     {
+      "rect": [
+       [
+        -0.7112,
+        1.016
+       ],
+       [
+        -0.3048,
+        1.6002
+       ]
+      ],
+      "layer": "silk.top"
+     },
+     {
+      "rect": [
+       [
+        -1.778,
+        0.762
+       ],
+       [
+        1.778,
+        8.382
+       ]
+      ],
+      "layer": "restrict.vias"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "at": [
+       -1.27,
+       0
+      ],
+      "drill": 0.8128
+     },
+     {
+      "name": "2",
+      "at": [
+       1.27,
+       0
+      ],
+      "drill": 0.8128
+     }
+    ]
+   },
+   {
+    "id": "madhu/TC26V",
+    "description": "TC26 vertical",
+    "graphics": [
+     {
+      "line": [
+       [
+        -0.127,
+        -0.508
+       ],
+       [
+        0.127,
+        -0.508
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        0.127,
+        0.508
+       ],
+       [
+        0.127,
+        -0.508
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        0.127,
+        0.508
+       ],
+       [
+        -0.127,
+        0.508
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -0.127,
+        -0.508
+       ],
+       [
+        -0.127,
+        0.508
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -0.381,
+        -0.508
+       ],
+       [
+        -0.381,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        0.381,
+        -0.508
+       ],
+       [
+        0.381,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        0.381,
+        0
+       ],
+       [
+        0.762,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        0.381,
+        0
+       ],
+       [
+        0.381,
+        0.508
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -0.381,
+        0
+       ],
+       [
+        -0.762,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -0.381,
+        0
+       ],
+       [
+        -0.381,
+        0.508
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        0,
+        1.016
+       ],
+       [
+        0.7184,
+        0.7184
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": -44.999323
+     },
+     {
+      "line": [
+       [
+        -0.7184,
+        0.7184
+       ],
+       [
+        0,
+        1.016
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": -44.999323
+     },
+     {
+      "line": [
+       [
+        -0.7184,
+        -0.7184
+       ],
+       [
+        0,
+        -1.016
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": 44.999323
+     },
+     {
+      "line": [
+       [
+        0,
+        -1.016
+       ],
+       [
+        0.7184,
+        -0.7184
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": 44.999323
+     },
+     {
+      "circle": [
+       0,
+       0
+      ],
+      "radius": 1.016,
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -2.032,
+       1.397
+      ],
+      "size": 1.27,
+      "layer": "names.top",
+      "ratio": 10
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -2.032,
+       -2.667
+      ],
+      "size": 1.27,
+      "layer": "values.top",
+      "ratio": 10
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "at": [
+       -1.27,
+       0
+      ],
+      "drill": 0.8128
+     },
+     {
+      "name": "2",
+      "at": [
+       1.27,
+       0
+      ],
+      "drill": 0.8128
+     }
+    ]
+   },
+   {
+    "id": "madhu/TC38H",
+    "description": "<b>CRYSTAL</b>",
+    "graphics": [
+     {
+      "line": [
+       [
+        -1.397,
+        1.651
+       ],
+       [
+        1.397,
+        1.651
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        1.27,
+        9.906
+       ],
+       [
+        1.524,
+        9.652
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        -1.524,
+        9.652
+       ],
+       [
+        -1.27,
+        9.906
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top",
+      "curve": -90
+     },
+     {
+      "line": [
+       [
+        -1.27,
+        9.906
+       ],
+       [
+        1.27,
+        9.906
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        1.397,
+        1.651
+       ],
+       [
+        1.397,
+        2.032
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        1.524,
+        2.032
+       ],
+       [
+        1.397,
+        2.032
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        1.524,
+        2.032
+       ],
+       [
+        1.524,
+        9.652
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -1.397,
+        1.651
+       ],
+       [
+        -1.397,
+        2.032
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -1.524,
+        2.032
+       ],
+       [
+        -1.397,
+        2.032
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -1.524,
+        2.032
+       ],
+       [
+        -1.524,
+        9.652
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        1.397,
+        2.032
+       ],
+       [
+        -1.397,
+        2.032
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.5588,
+        0.7112
+       ],
+       [
+        0.508,
+        0.762
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.508,
+        0.762
+       ],
+       [
+        0.508,
+        1.143
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.508,
+        0.762
+       ],
+       [
+        -0.508,
+        1.016
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.5588,
+        0.7112
+       ],
+       [
+        -0.508,
+        0.762
+       ]
+      ],
+      "width": 0.4064,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.635,
+        0.635
+       ],
+       [
+        1.27,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -0.635,
+        0.635
+       ],
+       [
+        -1.27,
+        0
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "fab.top"
+     },
+     {
+      "line": [
+       [
+        -0.762,
+        5.588
+       ],
+       [
+        -0.762,
+        5.207
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.762,
+        5.207
+       ],
+       [
+        -0.762,
+        5.207
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0.762,
+        5.207
+       ],
+       [
+        0.762,
+        5.588
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.762,
+        5.588
+       ],
+       [
+        0.762,
+        5.588
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.762,
+        5.969
+       ],
+       [
+        0,
+        5.969
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.762,
+        4.826
+       ],
+       [
+        0,
+        4.826
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0,
+        4.826
+       ],
+       [
+        0,
+        4.318
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0,
+        4.826
+       ],
+       [
+        0.762,
+        4.826
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0,
+        5.969
+       ],
+       [
+        0,
+        6.477
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        0,
+        5.969
+       ],
+       [
+        0.762,
+        5.969
+       ]
+      ],
+      "width": 0.1524,
+      "layer": "silk.top"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -1.905,
+       2.032
+      ],
+      "rot": 90,
+      "size": 1.27,
+      "layer": "names.top",
+      "ratio": 10
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       3.175,
+       2.032
+      ],
+      "rot": 90,
+      "size": 1.27,
+      "layer": "values.top",
+      "ratio": 10
+     },
+     {
+      "rect": [
+       [
+        0.3048,
+        1.016
+       ],
+       [
+        0.7112,
+        1.6002
+       ]
+      ],
+      "layer": "silk.top"
+     },
+     {
+      "rect": [
+       [
+        -0.7112,
+        1.016
+       ],
+       [
+        -0.3048,
+        1.6002
+       ]
+      ],
+      "layer": "silk.top"
+     },
+     {
+      "rect": [
+       [
+        -1.778,
+        1.016
+       ],
+       [
+        1.778,
+        10.414
+       ]
+      ],
+      "layer": "restrict.vias"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "at": [
+       -1.27,
+       0
+      ],
+      "drill": 0.8128
+     },
+     {
+      "name": "2",
+      "at": [
+       1.27,
+       0
+      ],
+      "drill": 0.8128
+     }
+    ]
+   },
+   {
+    "id": "madhu/TO-92",
+    "description": "<b>TO 92</b>",
+    "graphics": [
+     {
+      "line": [
+       [
+        -2.0946,
+        -1.651
+       ],
+       [
+        -0.7863,
+        2.5485
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top",
+      "curve": -111.098957,
+      "cap": "flat"
+     },
+     {
+      "line": [
+       [
+        0.7863,
+        2.5484
+       ],
+       [
+        2.0945,
+        -1.651
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top",
+      "curve": -111.09954,
+      "cap": "flat"
+     },
+     {
+      "line": [
+       [
+        -2.0945,
+        -1.651
+       ],
+       [
+        2.0945,
+        -1.651
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -2.6549,
+        -0.254
+       ],
+       [
+        -2.2537,
+        -0.254
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        -0.2863,
+        -0.254
+       ],
+       [
+        0.2863,
+        -0.254
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "line": [
+       [
+        2.2537,
+        -0.254
+       ],
+       [
+        2.6549,
+        -0.254
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "text": ">NAME",
+      "at": [
+       -1.905,
+       -3.175
+      ],
+      "size": 0.8128,
+      "layer": "names.top",
+      "ratio": 10
+     },
+     {
+      "text": ">VALUE",
+      "at": [
+       -1.905,
+       -4.445
+      ],
+      "size": 0.8128,
+      "layer": "names.top",
+      "ratio": 10
+     }
+    ],
+    "pads": [
+     {
+      "name": "3",
+      "at": [
+       1.27,
+       0
+      ],
+      "drill": 0.8128
+     },
+     {
+      "name": "2",
+      "at": [
+       0,
+       1.905
+      ],
+      "drill": 0.8128
+     },
+     {
+      "name": "1",
+      "at": [
+       -1.27,
+       0
+      ],
+      "drill": 0.8128
+     }
+    ]
+   },
+   {
+    "id": "madhu/VERTICAL-0.1",
+    "description": "0.1\" 2-pin vertical through hole device",
+    "graphics": [
+     {
+      "line": [
+       [
+        0,
+        0
+       ],
+       [
+        2.54,
+        0
+       ]
+      ],
+      "width": 0.2032,
+      "layer": "silk.top"
+     },
+     {
+      "circle": [
+       0,
+       0
+      ],
+      "radius": 1.27,
+      "width": 0.254,
+      "layer": "silk.top"
+     },
+     {
+      "text": ">Name",
+      "at": [
+       -0.635,
+       1.905
+      ],
+      "size": 0.8128,
+      "layer": "names.top"
+     },
+     {
+      "text": ">Value",
+      "at": [
+       -0.762,
+       -2.921
+      ],
+      "size": 0.8128,
+      "layer": "silk.top"
+     }
+    ],
+    "pads": [
+     {
+      "name": "1",
+      "at": [
+       0,
+       0
+      ],
+      "drill": 0.9,
+      "diameter": 1.8796
+     },
+     {
+      "name": "2",
+      "at": [
+       2.54,
+       0
+      ],
+      "drill": 0.9,
+      "diameter": 1.8796
+     }
+    ]
+   }
+  ],
+  "components": [
+   {
+    "id": "madhu/2N3904",
+    "prefix": "Q",
+    "description": "General purpose NPN 40V 200mA 625mW",
+    "gates": [
+     {
+      "name": "A",
+      "at": [
+       0,
+       0
+      ],
+      "symbol": "madhu/NPN"
+     }
+    ],
+    "variants": [
+     {
+      "name": "",
+      "footprint": "madhu/TO-92",
+      "pads": {
+       "A.B": [
+        "2"
+       ],
+       "A.C": [
+        "3"
+       ],
+       "A.E": [
+        "1"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "madhu/CAPACITOR-NP",
+    "prefix": "C",
+    "userValue": true,
+    "description": "<b>Non-polarized capacitor</b>\n0.1\", 0.2\" leaded capacitor.",
+    "gates": [
+     {
+      "name": "A",
+      "at": [
+       0,
+       0
+      ],
+      "symbol": "madhu/CAPACITOR-NP"
+     }
+    ],
+    "variants": [
+     {
+      "name": "0.1\"",
+      "footprint": "madhu/CAP-0.1",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     },
+     {
+      "name": "0.2\"",
+      "footprint": "madhu/CAP-0.2",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     },
+     {
+      "name": "0805",
+      "footprint": "madhu/0805",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     },
+     {
+      "name": "1206",
+      "footprint": "madhu/C1206",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     },
+     {
+      "name": "0603",
+      "footprint": "madhu/0603-CAP",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     },
+     {
+      "name": "0.3\"",
+      "footprint": "madhu/CAP-0.3",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "madhu/CRYSTAL",
+    "prefix": "X",
+    "userValue": true,
+    "description": "<b>CRYSTAL</b>",
+    "gates": [
+     {
+      "name": "A",
+      "at": [
+       0,
+       0
+      ],
+      "symbol": "madhu/Q"
+     }
+    ],
+    "variants": [
+     {
+      "name": "HC49S",
+      "footprint": "madhu/HC49/S",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      },
+      "technologies": {
+       "": {
+        "MF": {
+         "value": "",
+         "constant": false
+        },
+        "MPN": {
+         "value": "",
+         "constant": false
+        },
+        "OC_FARNELL": {
+         "value": "1667008",
+         "constant": false
+        },
+        "OC_NEWARK": {
+         "value": "unknown",
+         "constant": false
+        }
+       }
+      }
+     },
+     {
+      "name": "HC49U-H",
+      "footprint": "madhu/HC49U-H",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      },
+      "technologies": {
+       "": {
+        "MF": {
+         "value": "",
+         "constant": false
+        },
+        "MPN": {
+         "value": "",
+         "constant": false
+        },
+        "OC_FARNELL": {
+         "value": "1666973",
+         "constant": false
+        },
+        "OC_NEWARK": {
+         "value": "unknown",
+         "constant": false
+        }
+       }
+      }
+     },
+     {
+      "name": "HC49U-LM",
+      "footprint": "madhu/HC49U-LM",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      },
+      "technologies": {
+       "": {
+        "MF": {
+         "value": "",
+         "constant": false
+        },
+        "MPN": {
+         "value": "",
+         "constant": false
+        },
+        "OC_FARNELL": {
+         "value": "1666956",
+         "constant": false
+        },
+        "OC_NEWARK": {
+         "value": "unknown",
+         "constant": false
+        }
+       }
+      }
+     },
+     {
+      "name": "HC49U-V",
+      "footprint": "madhu/HC49U-V",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      },
+      "technologies": {
+       "": {
+        "MF": {
+         "value": "",
+         "constant": false
+        },
+        "MPN": {
+         "value": "",
+         "constant": false
+        },
+        "OC_FARNELL": {
+         "value": "1666969",
+         "constant": false
+        },
+        "OC_NEWARK": {
+         "value": "unknown",
+         "constant": false
+        }
+       }
+      }
+     },
+     {
+      "name": "HC49UP",
+      "footprint": "madhu/HC49UP",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      },
+      "technologies": {
+       "": {
+        "MF": {
+         "value": "",
+         "constant": false
+        },
+        "MPN": {
+         "value": "",
+         "constant": false
+        },
+        "OC_FARNELL": {
+         "value": "unknown",
+         "constant": false
+        },
+        "OC_NEWARK": {
+         "value": "unknown",
+         "constant": false
+        }
+       }
+      }
+     },
+     {
+      "name": "SM49",
+      "footprint": "madhu/SM49",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      },
+      "technologies": {
+       "": {
+        "MF": {
+         "value": "",
+         "constant": false
+        },
+        "MPN": {
+         "value": "",
+         "constant": false
+        },
+        "OC_FARNELL": {
+         "value": "unknown",
+         "constant": false
+        },
+        "OC_NEWARK": {
+         "value": "unknown",
+         "constant": false
+        }
+       }
+      }
+     },
+     {
+      "name": "TC26H",
+      "footprint": "madhu/TC26H",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      },
+      "technologies": {
+       "": {
+        "MF": {
+         "value": "",
+         "constant": false
+        },
+        "MPN": {
+         "value": "",
+         "constant": false
+        },
+        "OC_FARNELL": {
+         "value": "unknown",
+         "constant": false
+        },
+        "OC_NEWARK": {
+         "value": "unknown",
+         "constant": false
+        }
+       }
+      }
+     },
+     {
+      "name": "TC26V",
+      "footprint": "madhu/TC26V",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      },
+      "technologies": {
+       "": {
+        "MF": {
+         "value": "",
+         "constant": false
+        },
+        "MPN": {
+         "value": "",
+         "constant": false
+        },
+        "OC_FARNELL": {
+         "value": "unknown",
+         "constant": false
+        },
+        "OC_NEWARK": {
+         "value": "unknown",
+         "constant": false
+        }
+       }
+      }
+     },
+     {
+      "name": "TC38H",
+      "footprint": "madhu/TC38H",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      },
+      "technologies": {
+       "": {
+        "MF": {
+         "value": "",
+         "constant": false
+        },
+        "MPN": {
+         "value": "",
+         "constant": false
+        },
+        "OC_FARNELL": {
+         "value": "unknown",
+         "constant": false
+        },
+        "OC_NEWARK": {
+         "value": "unknown",
+         "constant": false
+        }
+       }
+      }
+     },
+     {
+      "name": "-FC-135",
+      "footprint": "madhu/FC-135",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "madhu/RESISTOR",
+    "prefix": "R",
+    "userValue": true,
+    "description": "<b>Resistor</b>\nBasic schematic elements and footprints for 0603, 1206, and PTH resistors.",
+    "gates": [
+     {
+      "name": "A",
+      "at": [
+       0,
+       0
+      ],
+      "symbol": "madhu/RESISTOR"
+     }
+    ],
+    "variants": [
+     {
+      "name": "1206",
+      "footprint": "madhu/1206",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     },
+     {
+      "name": "AXIAL-0.3",
+      "footprint": "madhu/AXIAL-0.3",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     },
+     {
+      "name": "VERTICAL-0.1",
+      "footprint": "madhu/VERTICAL-0.1",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     },
+     {
+      "name": "0805-RES",
+      "footprint": "madhu/0805",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     },
+     {
+      "name": "0603-RES",
+      "footprint": "madhu/0603-RES",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     },
+     {
+      "name": "0402-RES",
+      "footprint": "madhu/0402-RES",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     },
+     {
+      "name": "PTH-1/4W",
+      "footprint": "madhu/AXIAL-0.4",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     },
+     {
+      "name": "PTH-1/2W",
+      "footprint": "madhu/AXIAL-0.5",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     },
+     {
+      "name": "PTH-1W",
+      "footprint": "madhu/AXIAL-0.6",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     },
+     {
+      "name": "PTH-2W",
+      "footprint": "madhu/AXIAL-0.8",
+      "pads": {
+       "A.1": [
+        "1"
+       ],
+       "A.2": [
+        "2"
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "supply2/GND",
+    "prefix": "SUPPLY",
+    "description": "<b>SUPPLY SYMBOL</b>",
+    "eagle": {
+     "attrs": {
+      "urn": "urn:adsk.eagle:component:27037/1",
+      "library_version": "2"
+     }
+    },
+    "gates": [
+     {
+      "name": "GND",
+      "at": [
+       0,
+       0
+      ],
+      "symbol": "supply2/GND"
+     }
+    ],
+    "variants": [
+     {
+      "name": "",
+      "pads": {}
+     }
+    ]
+   },
+   {
+    "id": "supply2/VCC",
+    "prefix": "SUPPLY",
+    "description": "<b>SUPPLY SYMBOL</b>",
+    "eagle": {
+     "attrs": {
+      "urn": "urn:adsk.eagle:component:27060/1",
+      "library_version": "2"
+     }
+    },
+    "gates": [
+     {
+      "name": "G$1",
+      "at": [
+       0,
+       0
+      ],
+      "symbol": "supply2/VCC"
+     }
+    ],
+    "variants": [
+     {
+      "name": "",
+      "pads": {}
+     }
+    ]
+   }
+  ]
+ },
+ "parts": [
+  {
+   "name": "Y1",
+   "component": "madhu/CRYSTAL",
+   "variant": "HC49S",
+   "value": "20MHz",
+   "attributes": {
+    "BLOCK": "Oscillator"
+   }
+  },
+  {
+   "name": "R1",
+   "component": "madhu/RESISTOR",
+   "variant": "0805-RES",
+   "value": "100k",
+   "attributes": {
+    "BLOCK": "Oscillator"
+   }
+  },
+  {
+   "name": "R2",
+   "component": "madhu/RESISTOR",
+   "variant": "0805-RES",
+   "value": "100k",
+   "attributes": {
+    "BLOCK": "Oscillator"
+   }
+  },
+  {
+   "name": "C1",
+   "component": "madhu/CAPACITOR-NP",
+   "variant": "0805",
+   "value": "27p",
+   "attributes": {
+    "BLOCK": "Oscillator"
+   }
+  },
+  {
+   "name": "C2",
+   "component": "madhu/CAPACITOR-NP",
+   "variant": "0805",
+   "value": "27p",
+   "attributes": {
+    "BLOCK": "Oscillator"
+   }
+  },
+  {
+   "name": "Q1",
+   "component": "madhu/2N3904",
+   "variant": "",
+   "attributes": {
+    "BLOCK": "Oscillator"
+   }
+  },
+  {
+   "name": "RE",
+   "component": "madhu/RESISTOR",
+   "variant": "0805-RES",
+   "value": "2.2k",
+   "attributes": {
+    "BLOCK": "Oscillator"
+   }
+  },
+  {
+   "name": "SUPPLY1",
+   "component": "supply2/GND",
+   "variant": ""
+  },
+  {
+   "name": "SUPPLY5",
+   "component": "supply2/VCC",
+   "variant": ""
+  }
+ ],
+ "nets": [
+  {
+   "name": "B",
+   "segments": [
+    {
+     "sheet": "1",
+     "junctions": [
+      [
+       25.4,
+       43.18
+      ],
+      [
+       25.4,
+       45.72
+      ],
+      [
+       35.56,
+       45.72
+      ]
+     ],
+     "pins": [
+      {
+       "part": "Y1",
+       "gate": "A",
+       "pin": "1"
+      },
+      {
+       "part": "R1",
+       "gate": "A",
+       "pin": "2"
+      },
+      {
+       "part": "R2",
+       "gate": "A",
+       "pin": "1"
+      },
+      {
+       "part": "C1",
+       "gate": "A",
+       "pin": "1"
+      },
+      {
+       "part": "Q1",
+       "gate": "A",
+       "pin": "B"
+      }
+     ],
+     "wires": [
+      {
+       "line": [
+        [
+         12.7,
+         25.4
+        ],
+        [
+         12.7,
+         43.18
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         12.7,
+         43.18
+        ],
+        [
+         25.4,
+         43.18
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         25.4,
+         30.48
+        ],
+        [
+         25.4,
+         43.18
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         25.4,
+         43.18
+        ],
+        [
+         25.4,
+         45.72
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         25.4,
+         45.72
+        ],
+        [
+         25.4,
+         48.26
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         25.4,
+         45.72
+        ],
+        [
+         35.56,
+         45.72
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         35.56,
+         45.72
+        ],
+        [
+         40.64,
+         45.72
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         35.56,
+         43.18
+        ],
+        [
+         35.56,
+         45.72
+        ]
+       ],
+       "width": 0.1524
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "OUT",
+   "segments": [
+    {
+     "sheet": "1",
+     "junctions": [
+      [
+       45.72,
+       38.1
+      ],
+      [
+       45.72,
+       33.02
+      ],
+      [
+       35.56,
+       33.02
+      ]
+     ],
+     "pins": [
+      {
+       "part": "Q1",
+       "gate": "A",
+       "pin": "E"
+      },
+      {
+       "part": "C1",
+       "gate": "A",
+       "pin": "2"
+      },
+      {
+       "part": "C2",
+       "gate": "A",
+       "pin": "1"
+      },
+      {
+       "part": "RE",
+       "gate": "A",
+       "pin": "1"
+      }
+     ],
+     "wires": [
+      {
+       "line": [
+        [
+         45.72,
+         40.64
+        ],
+        [
+         45.72,
+         38.1
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         45.72,
+         38.1
+        ],
+        [
+         45.72,
+         33.02
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         45.72,
+         33.02
+        ],
+        [
+         45.72,
+         30.48
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         35.56,
+         35.56
+        ],
+        [
+         35.56,
+         33.02
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         35.56,
+         33.02
+        ],
+        [
+         35.56,
+         27.94
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         35.56,
+         33.02
+        ],
+        [
+         45.72,
+         33.02
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         45.72,
+         38.1
+        ],
+        [
+         55.88,
+         38.1
+        ]
+       ],
+       "width": 0.1524
+      }
+     ],
+     "labels": [
+      {
+       "at": [
+        56.642,
+        37.338
+       ],
+       "size": 1.778,
+       "layer": "names"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "VCC",
+   "segments": [
+    {
+     "sheet": "1",
+     "junctions": [
+      [
+       35.56,
+       60.96
+      ]
+     ],
+     "pins": [
+      {
+       "part": "R1",
+       "gate": "A",
+       "pin": "1"
+      },
+      {
+       "part": "Q1",
+       "gate": "A",
+       "pin": "C"
+      },
+      {
+       "part": "SUPPLY5",
+       "gate": "G$1",
+       "pin": "VCC"
+      }
+     ],
+     "wires": [
+      {
+       "line": [
+        [
+         25.4,
+         58.42
+        ],
+        [
+         25.4,
+         60.96
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         25.4,
+         60.96
+        ],
+        [
+         35.56,
+         60.96
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         35.56,
+         60.96
+        ],
+        [
+         45.72,
+         60.96
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         45.72,
+         60.96
+        ],
+        [
+         45.72,
+         50.8
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         35.56,
+         60.96
+        ],
+        [
+         35.56,
+         63.5
+        ]
+       ],
+       "width": 0.1524
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GND",
+   "segments": [
+    {
+     "sheet": "1",
+     "junctions": [
+      [
+       25.4,
+       17.78
+      ],
+      [
+       30.48,
+       17.78
+      ],
+      [
+       35.56,
+       17.78
+      ]
+     ],
+     "pins": [
+      {
+       "part": "Y1",
+       "gate": "A",
+       "pin": "2"
+      },
+      {
+       "part": "R2",
+       "gate": "A",
+       "pin": "2"
+      },
+      {
+       "part": "C2",
+       "gate": "A",
+       "pin": "2"
+      },
+      {
+       "part": "RE",
+       "gate": "A",
+       "pin": "2"
+      },
+      {
+       "part": "SUPPLY1",
+       "gate": "GND",
+       "pin": "GND"
+      }
+     ],
+     "wires": [
+      {
+       "line": [
+        [
+         12.7,
+         20.32
+        ],
+        [
+         12.7,
+         17.78
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         12.7,
+         17.78
+        ],
+        [
+         25.4,
+         17.78
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         25.4,
+         20.32
+        ],
+        [
+         25.4,
+         17.78
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         25.4,
+         17.78
+        ],
+        [
+         30.48,
+         17.78
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         30.48,
+         17.78
+        ],
+        [
+         35.56,
+         17.78
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         35.56,
+         20.32
+        ],
+        [
+         35.56,
+         17.78
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         35.56,
+         17.78
+        ],
+        [
+         45.72,
+         17.78
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         45.72,
+         17.78
+        ],
+        [
+         45.72,
+         20.32
+        ]
+       ],
+       "width": 0.1524
+      },
+      {
+       "line": [
+        [
+         30.48,
+         17.78
+        ],
+        [
+         30.48,
+         15.24
+        ]
+       ],
+       "width": 0.1524
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "schematic": {
+  "grid": {
+   "step": 2.54,
+   "fine": 0.254,
+   "unit": "inch"
+  },
+  "sheets": [
+   {
+    "id": "1",
+    "drawing": [],
+    "gates": [
+     {
+      "part": "Y1",
+      "gate": "A",
+      "at": [
+       12.7,
+       22.86
+      ],
+      "rot": 270,
+      "smashed": true,
+      "labels": [
+       {
+        "attr": "NAME",
+        "at": [
+         10.16,
+         23.1648
+        ],
+        "size": 1.778,
+        "layer": "names",
+        "align": "bottom-right"
+       },
+       {
+        "attr": "VALUE",
+        "at": [
+         10.16,
+         22.5552
+        ],
+        "size": 1.778,
+        "layer": "values",
+        "align": "top-right"
+       }
+      ]
+     },
+     {
+      "part": "R1",
+      "gate": "A",
+      "at": [
+       25.4,
+       53.34
+      ],
+      "rot": 270,
+      "smashed": true,
+      "labels": [
+       {
+        "attr": "NAME",
+        "at": [
+         23.622,
+         53.6448
+        ],
+        "size": 1.778,
+        "layer": "names",
+        "align": "bottom-right"
+       },
+       {
+        "attr": "VALUE",
+        "at": [
+         23.622,
+         53.0352
+        ],
+        "size": 1.778,
+        "layer": "values",
+        "align": "top-right"
+       }
+      ]
+     },
+     {
+      "part": "R2",
+      "gate": "A",
+      "at": [
+       25.4,
+       25.4
+      ],
+      "rot": 270,
+      "smashed": true,
+      "labels": [
+       {
+        "attr": "NAME",
+        "at": [
+         23.622,
+         25.7048
+        ],
+        "size": 1.778,
+        "layer": "names",
+        "align": "bottom-right"
+       },
+       {
+        "attr": "VALUE",
+        "at": [
+         23.622,
+         25.0952
+        ],
+        "size": 1.778,
+        "layer": "values",
+        "align": "top-right"
+       }
+      ]
+     },
+     {
+      "part": "C1",
+      "gate": "A",
+      "at": [
+       35.56,
+       38.1
+      ],
+      "smashed": true,
+      "labels": [
+       {
+        "attr": "NAME",
+        "at": [
+         38.608,
+         39.5478
+        ],
+        "size": 1.778,
+        "layer": "names"
+       },
+       {
+        "attr": "VALUE",
+        "at": [
+         38.608,
+         38.9382
+        ],
+        "size": 1.778,
+        "layer": "values",
+        "align": "top-left"
+       }
+      ]
+     },
+     {
+      "part": "C2",
+      "gate": "A",
+      "at": [
+       35.56,
+       22.86
+      ],
+      "smashed": true,
+      "labels": [
+       {
+        "attr": "NAME",
+        "at": [
+         38.608,
+         24.3078
+        ],
+        "size": 1.778,
+        "layer": "names"
+       },
+       {
+        "attr": "VALUE",
+        "at": [
+         38.608,
+         23.6982
+        ],
+        "size": 1.778,
+        "layer": "values",
+        "align": "top-left"
+       }
+      ]
+     },
+     {
+      "part": "Q1",
+      "gate": "A",
+      "at": [
+       43.18,
+       45.72
+      ],
+      "smashed": true,
+      "labels": [
+       {
+        "attr": "NAME",
+        "at": [
+         47.498,
+         46.0248
+        ],
+        "size": 1.778,
+        "layer": "names"
+       },
+       {
+        "attr": "VALUE",
+        "at": [
+         47.498,
+         45.4152
+        ],
+        "size": 1.778,
+        "layer": "values",
+        "align": "top-left"
+       }
+      ]
+     },
+     {
+      "part": "RE",
+      "gate": "A",
+      "at": [
+       45.72,
+       25.4
+      ],
+      "rot": 270,
+      "smashed": true,
+      "labels": [
+       {
+        "attr": "NAME",
+        "at": [
+         47.498,
+         25.7048
+        ],
+        "size": 1.778,
+        "layer": "names"
+       },
+       {
+        "attr": "VALUE",
+        "at": [
+         47.498,
+         25.0952
+        ],
+        "size": 1.778,
+        "layer": "values",
+        "align": "top-left"
+       }
+      ]
+     },
+     {
+      "part": "SUPPLY1",
+      "gate": "GND",
+      "at": [
+       30.48,
+       12.7
+      ]
+     },
+     {
+      "part": "SUPPLY5",
+      "gate": "G$1",
+      "at": [
+       35.56,
+       66.04
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "board": {
+  "layers": [
+   "copper.top",
+   "copper.bottom"
+  ],
+  "grid": {
+   "step": 0.635,
+   "fine": 0.127,
+   "unit": "mm"
+  },
+  "footprints": [
+   {
+    "part": "Y1",
+    "at": [
+     -10.16,
+     39.37
+    ]
+   },
+   {
+    "part": "R1",
+    "at": [
+     -10.16,
+     34.29
+    ]
+   },
+   {
+    "part": "R2",
+    "at": [
+     -10.16,
+     29.21
+    ]
+   },
+   {
+    "part": "C1",
+    "at": [
+     -10.16,
+     24.13
+    ]
+   },
+   {
+    "part": "C2",
+    "at": [
+     -10.16,
+     19.05
+    ]
+   },
+   {
+    "part": "Q1",
+    "at": [
+     -10.16,
+     13.97
+    ]
+   },
+   {
+    "part": "RE",
+    "at": [
+     -10.16,
+     8.89
+    ]
+   }
+  ],
+  "drawing": [
+   {
+    "line": [
+     [
+      0,
+      0
+     ],
+     [
+      50,
+      0
+     ]
+    ],
+    "width": 0,
+    "layer": "outline"
+   },
+   {
+    "line": [
+     [
+      50,
+      0
+     ],
+     [
+      50,
+      40
+     ]
+    ],
+    "width": 0,
+    "layer": "outline"
+   },
+   {
+    "line": [
+     [
+      50,
+      40
+     ],
+     [
+      0,
+      40
+     ]
+    ],
+    "width": 0,
+    "layer": "outline"
+   },
+   {
+    "line": [
+     [
+      0,
+      40
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    "width": 0,
+    "layer": "outline"
+   }
+  ]
+ }
+}
