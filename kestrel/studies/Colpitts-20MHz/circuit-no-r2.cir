@@ -1,0 +1,13 @@
+* 20 MHz crystal Colpitts without R2, seen through a 10x probe
+V1 vcc 0 5
+R1 vcc b 100k
+Y1 b 0 20Meg CL=18p ESR=30 C0=4p Cm=15f
+Q1 vcc b e 2N3904
+C1 b e 27p
+C2 e 0 27p
+RE e 0 2.2k
+* the probe: 10 Mohm and 10 pF
+RP e 0 10Meg
+CP e 0 10p
+* stray capacitance at the base (next to nothing until measured)
+CS b 0 0.001p

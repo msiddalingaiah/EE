@@ -1,4 +1,4 @@
-# 20 MHz crystal Colpitts: output swing against emitter resistance
+# 20 MHz crystal Colpitts: what sets the output swing
 
 **Status:** prediction, December 27, 2026. Bench measurements are still to come.
 
@@ -13,6 +13,10 @@
   0.6 V p-p.
 - Oscillation stops near 52 kΩ.
 - A 10x probe changes the circuit. Without one, the swing at 2.2 kΩ would be 4.0 V p-p.
+- **Without R2,** the swing is lower below about 4 kΩ and higher above it. It depends less on the
+  crystal and more on the transistor's gain.
+- **With a current mirror** in place of the resistor, the swing is nearly proportional to emitter
+  current: about 2.4 V p-p per mA for a 30 Ω crystal, up to about 1.2 mA.
 
 ## Circuit
 
@@ -51,9 +55,63 @@ passes Osprey's drafting and electrical checks.
 Margin and power are for 30 Ω. Start margin is the oscillator's negative resistance divided by the
 crystal's ESR; it must be above 1. More points are in [swing.csv](swing.csv).
 
+## Variation: without R2
+
+![Predicted swing with and without R2](swing-no-r2.png)
+
+The base then rests near 4.4 V instead of 2.4 V (at 2.2 kΩ). That roughly doubles the emitter current
+for a given resistor, but leaves less headroom: the peaks stop at about 4.9 V over nearly the whole
+range. Oscillation continues to about 105 kΩ. Circuit: [circuit-no-r2.cir](circuit-no-r2.cir); data:
+[swing-no-r2.csv](swing-no-r2.csv).
+
+| Emitter resistor | Swing with R2 | Swing without R2 | Crystal power without R2 | Measured without R2 |
+|---|---|---|---|---|
+| 1.5 kΩ | 3.80 V p-p | 2.94 V p-p | 1.33 mW | |
+| 2.2 kΩ | 3.25 V p-p | 2.38 V p-p | 893 µW | |
+| 3.3 kΩ | 2.07 V p-p | 1.86 V p-p | 552 µW | |
+| 4.7 kΩ | 1.39 V p-p | 1.50 V p-p | 352 µW | |
+| 6.8 kΩ | 0.92 V p-p | 1.19 V p-p | 217 µW | |
+| 10 kΩ | 0.60 V p-p | 0.94 V p-p | 131 µW | |
+| 15 kΩ | 0.38 V p-p | 0.74 V p-p | 76 µW | |
+
+- **For a design, keep R2.** For the same 0.9 V p-p it puts less power into the crystal (96 µW at
+  6.8 kΩ, against 131 µW at 10 kΩ without it), and the bias depends less on gain. At 4.7 kΩ, a gain
+  of 100 instead of 300 changes the swing by -9% with R2 and +21% without.
+- **As a test, it's useful.** At 4.7 kΩ, crystals of 20 to 40 Ω give 1.37 to 1.70 V p-p without R2,
+  against 1.06 to 2.06 V with it. So this version mostly tests the transistor model.
+
+## Variation: current mirror
+
+![Schematic with a current mirror in place of the emitter resistor](schematic-mirror.png)
+
+RREF and Q2 set the current, and Q3 draws it from the emitter. The simulated circuit is
+[circuit-mirror.cir](circuit-mirror.cir); the drawing is [schematic-mirror.osprey](schematic-mirror.osprey).
+
+![Predicted swing against average emitter current, for the mirror and the resistor](swing-mirror.png)
+
+| RREF | Emitter current | Swing | Crystal power | Measured current | Measured swing |
+|---|---|---|---|---|---|
+| 3.3 kΩ | 1.48 mA | 3.23 V p-p | 1.59 mW | | |
+| 4.7 kΩ | 1.01 mA | 2.38 V p-p | 810 µW | | |
+| 6.8 kΩ | 0.68 mA | 1.62 V p-p | 374 µW | | |
+| 10 kΩ | 0.45 mA | 1.08 V p-p | 165 µW | | |
+| 15 kΩ | 0.30 mA | 0.70 V p-p | 69 µW | | |
+| 33 kΩ | 0.14 mA | 0.29 V p-p | 12 µW | | |
+
+The current is the average into Q3's collector. More points, and 20 and 40 Ω crystals, are in
+[swing-mirror.csv](swing-mirror.csv).
+
+- **The slope measures the crystal:** about 3.2 V/mA at 20 Ω, 2.4 at 30 Ω and 1.9 at 40 Ω. Stray
+  capacitance still affects it.
+- **The bend near 1.4 mA** is where the peaks reach the 5 V supply. Below it, the bottom of the
+  waveform hardly moves from 1.75 V, and only the peaks rise.
+- **The mirror costs about 15% of the swing** at the same current. Q3's collector-base capacitance adds to
+  C2. With it removed in simulation, the mirror gives more swing than the resistor.
+- **It can control the amplitude electronically,** as the first step to automatic level control.
+
 ## How far to trust it
 
-**The arithmetic is checked.** ngspice, run as a long transient on the same circuit, agrees within 0.2%:
+**The arithmetic is checked.** ngspice, run as a long transient on the same circuits, agrees within 0.6%:
 
 | Emitter resistor | Kestrel | ngspice |
 |---|---|---|
@@ -61,6 +119,12 @@ crystal's ESR; it must be above 1. More points are in [swing.csv](swing.csv).
 | 1.5 kΩ | 3.795 V p-p | 3.789 V p-p |
 | 4.7 kΩ | 1.391 V p-p | 1.390 V p-p |
 | 15 kΩ | 0.3763 V p-p | 0.3762 V p-p |
+| 2.2 kΩ, without R2 | 2.380 V p-p | 2.371 V p-p |
+| 15 kΩ, without R2 | 0.7366 V p-p | 0.7367 V p-p |
+| Mirror at 1.50 mA | 3.250 V p-p | 3.248 V p-p |
+| Mirror at 0.30 mA | 0.6964 V p-p | 0.6963 V p-p |
+
+The largest difference seen was 0.6%, in the mirror at 2.3 mA.
 
 Both use the same transistor model, so this says nothing about whether the model fits the real parts.
 
@@ -76,8 +140,12 @@ them apart.
 
 1. Put a pot in place of the emitter resistor, with a fixed 1.5 kΩ in series on the emitter side.
    Measure the total resistance with the power off, and fill in the table.
-2. Save a scope trace at 2.2 kΩ as CSV.
-3. Sweep the crystal with the NanoVNA and fit it with `kestrel xtal --fit`.
+2. Lift one end of R2 and repeat the same settings. Expect less swing at 2.2 kΩ and more at 10 kΩ.
+3. Build the mirror with 3.9 kΩ in series with a 100 kΩ pot for RREF. To measure the current, put 100 Ω
+   in both mirror emitters and read the DC voltage across Q3's: 100 mV is 1 mA. In simulation this
+   lowers the current by 3 to 14%, so plot against the measured current.
+4. Save a scope trace at 2.2 kΩ as CSV.
+5. Sweep the crystal with the NanoVNA and fit it with `kestrel xtal --fit`.
 
 ## Reproduce
 
@@ -86,3 +154,7 @@ From this folder, with Kestrel built or in `bin`:
     ..\..\bin\kestrel osc circuit.cir --at Y1 --probe e
     ..\..\bin\kestrel sweep circuit.cir --at Y1 --probe e --vary RE=1.5k,2.2k,3.3k,4.7k,6.8k,10k,15k
     ..\..\bin\kestrel sweep circuit.cir --at Y1 --probe e --vary Y1.ESR=20,30,40 --vary RE=2.2k,4.7k,10k
+    ..\..\bin\kestrel sweep circuit-no-r2.cir --at Y1 --probe e --vary RE=1.5k,2.2k,3.3k,4.7k,6.8k,10k,15k
+    ..\..\bin\kestrel osc circuit-mirror.cir --at Y1 --probe "e,I(VM)" --set RREF=5.6k
+
+For the mirror, the average of I(VM) is the emitter current.

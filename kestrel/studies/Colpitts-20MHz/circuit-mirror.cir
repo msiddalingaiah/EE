@@ -1,0 +1,19 @@
+* 20 MHz crystal Colpitts with a current-mirror tail, seen through a 10x probe
+V1 vcc 0 5
+R1 vcc b 100k
+R2 b 0 100k
+Y1 b 0 20Meg CL=18p ESR=30 C0=4p Cm=15f
+Q1 vcc b e 2N3904
+C1 b e 27p
+C2 e 0 27p
+* the mirror: RREF and Q2 set the current, Q3 draws it from the emitter
+RREF vcc ref 5.6k
+Q2 ref ref 0 2N3904
+Q3 sink ref 0 2N3904
+* 0 V source: its current is the emitter current
+VM e sink 0
+* the probe: 10 Mohm and 10 pF
+RP e 0 10Meg
+CP e 0 10p
+* stray capacitance at the base (next to nothing until measured)
+CS b 0 0.001p

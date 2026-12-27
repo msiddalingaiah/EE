@@ -255,7 +255,7 @@ fn osc_text(c: &Circuit, r: &osc::Osc, p: &[usize]) {
     println!("  frequency            {:.6} MHz{}", s.f / 1e6, ppm(r).map(|p| format!(" ({p:+.1} ppm from marked)")).unwrap_or_default());
     println!("  resonator current    {}A rms", eng(s.current / 2f64.sqrt()));
     println!("  power in resonator   {}W", eng(r.drive().unwrap()));
-    for &i in p { let (l, h) = s.swing(i); println!("  {:<20} {}{u} p-p ({} to {}{u})", c.names[i], eng(h - l), eng(l), eng(h), u = unit(c, i)); }
+    for &i in p { let (l, h) = s.swing(i); println!("  {:<20} {}{u} p-p ({} to {}{u}), average {}{u}", c.names[i], eng(h - l), eng(l), eng(h), eng(s.coef[i][0]), u = unit(c, i)); }
     if s.tail > 1e-3 { println!("  note: harmonic {} is still {:.1e} of the fundamental; try more --harmonics", s.harmonics, s.tail); }
 }
 fn osc_json(c: &Circuit, r: &osc::Osc, p: &[usize]) -> String {
@@ -268,7 +268,7 @@ fn osc_json(c: &Circuit, r: &osc::Osc, p: &[usize]) -> String {
         kv.push(("resonator_current_rms", jn(s.current / 2f64.sqrt())));
         kv.push(("drive_level", jn(r.drive().unwrap())));
         kv.push(("last_harmonic", jn(s.tail)));
-        kv.push(("nodes", obj(&p.iter().map(|&i| { let (l, h) = s.swing(i); (c.names[i].as_str(), obj(&[("min", jn(l)), ("max", jn(h)), ("pp", jn(h - l)), ("fundamental", jn(s.coef[i][1].hypot(s.coef[i][2])))])) }).collect::<Vec<_>>())));
+        kv.push(("nodes", obj(&p.iter().map(|&i| { let (l, h) = s.swing(i); (c.names[i].as_str(), obj(&[("min", jn(l)), ("max", jn(h)), ("pp", jn(h - l)), ("average", jn(s.coef[i][0])), ("fundamental", jn(s.coef[i][1].hypot(s.coef[i][2])))])) }).collect::<Vec<_>>())));
     }
     obj(&kv)
 }
