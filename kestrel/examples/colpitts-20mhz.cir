@@ -1,0 +1,10 @@
+* 20 MHz crystal Colpitts, 2N3904, 5 V
+* Emitter output. The crystal line is the datasheet: marked frequency, load, ESR, C0, Cm.
+V1 vcc 0 5
+R1 vcc b 47k
+R2 b 0 56k
+Y1 b 0 20Meg CL=18p ESR=40 C0=4p Cm=15f
+Q1 vcc b e 2N3904
+C1 b e 27p
+C2 e 0 27p
+RE e 0 2.35k
