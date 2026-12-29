@@ -1,11 +1,13 @@
 * 20 MHz crystal Colpitts as built over copper-clad board (skywire), with a 10x probe
-* The crystal ESR is tuned to one trace (transistor B, 2.2k), not measured
+* Crystal as measured (bench/crystal.s1p), except C0, a typical value. RBX adds base resistance and is
+* tuned to one trace (transistor B, 2.2k)
 V1 vcc 0 5
 CB vcc 0 15n
 R1 vcc b 100k
 R2 b 0 100k
-Y1 b 0 20Meg CL=18p ESR=21.6 C0=4.5p Cm=15f
-Q1 vcc b e 2N3904
+Y1 b 0 19.99533Meg ESR=14.3 C0=4.5p Cm=10.8f
+RBX b bx 113
+Q1 vcc bx e 2N3904
 C1 b e 26p
 C2 e 0 26p
 RE e 0 2.2k

@@ -1,14 +1,15 @@
 # 20 MHz crystal Colpitts: what sets the output swing
 
-**Status:** predicted December 27, 2026; checked against a skywire build on December 29. The crystal's
-ESR is still inferred, not measured.
+**Status:** predicted December 27, 2026; checked on December 29 against a skywire build and a measured
+crystal.
 
 ## Findings
 
-- **On the bench, Kestrel predicts the swing within about 5%.** Its unknowns were tuned to one trace
-  and tried on three others, with two transistors and two emitter resistors. See
+- **On the bench, Kestrel predicts the swing within about 3%,** with the crystal measured and the rest tuned to
+  one trace. The other three traces cover two transistors and two emitter resistors. See
   [Bench results](#bench-results-skywire-build).
-- **It reads the average level high,** by 0.05 to 0.24 V, more at larger swings. The cause isn't known.
+- **The crystal's ESR is 14.3 Ω.** Before it was measured, the scope traces alone had pointed to 12 to 24 Ω.
+- **It reads the average level high,** by 0.05 to 0.3 V, more at larger swings. The cause isn't known.
 - As first predicted, with a 30 Ω crystal: at 2.2 kΩ, the scope should show about **3.2 V p-p** at the
   emitter, from 1.4 to 4.7 V, with a kink on the rising side near 3.4 V.
 - 2.2 kΩ sits at a bend in the curve. Below about 2 kΩ the 5 V supply limits the swing. Above it,
@@ -47,20 +48,20 @@ clip on a Siglent SDS1202X-E. The simulated circuit is [circuit-skywire.cir](cir
 
 ![Measured and simulated emitter waveforms for two transistors and two emitter resistors](skywire.png)
 
-The plot uses that one circuit file, with only its crystal ESR tuned, to the first trace. Its swings run
-up to 8% above the measured ones. The table uses
-[bench/tune.py](bench/tune.py), which allows for all the unknowns: of 900 random circuits, it keeps the
-52 that match the first trace, and runs only those at the other settings.
+The plot uses that one circuit file for all four traces. Its crystal is as measured, and one value, the
+transistor's extra base resistance (RBX), is tuned to the first trace. The table uses
+[bench/tune.py](bench/tune.py), which allows for everything still unknown: of 600 random circuits, it keeps
+the 78 that match the first trace, and runs those at the other settings. Ranges cover 90% of the circuits.
 
-| Transistor, emitter resistor | Predicted swing (90% range) | Measured swing | Predicted average | Measured average |
-|---|---|---|---|---|
-| B, 2.2 kΩ | *tuned to this trace* | 3.10 V p-p | 2.85 V | 2.61 V |
-| B, 5.1 kΩ | 1.18 V p-p (1.11 to 1.24) | 1.16 V p-p | 2.24 V | 2.16 V |
-| A, 5.1 kΩ | 1.21 V p-p (1.14 to 1.28) | 1.17 V p-p | 2.29 V | 2.24 V |
-| A, 2.2 kΩ | 3.23 V p-p (3.15 to 3.30) | 3.17 V p-p | 3.01 V | 2.81 V |
+| Transistor, emitter resistor | Swing, nothing tuned | Swing, tuned to the first trace | Measured swing | Tuned average | Measured average |
+|---|---|---|---|---|---|
+| B, 2.2 kΩ | 2.79 to 3.63 V p-p | *tuned here* | 3.10 V p-p | 2.90 V | 2.61 V |
+| B, 5.1 kΩ | 1.06 to 1.86 V p-p | 1.15 V p-p (1.10 to 1.21) | 1.16 V p-p | 2.24 V | 2.16 V |
+| A, 5.1 kΩ | 1.09 to 1.91 V p-p | 1.18 V p-p (1.13 to 1.24) | 1.17 V p-p | 2.29 V | 2.24 V |
+| A, 2.2 kΩ | 2.98 to 3.57 V p-p | 3.22 V p-p (3.16 to 3.28) | 3.17 V p-p | 3.06 V | 2.81 V |
 
-Before the last trace was taken, the prediction for it was about 3.2 V p-p. The two 5.1 kΩ rows were run
-after their traces, without retuning anything but the gain of transistor A, which comes from its bias.
+These figures were run after the traces, once the crystal was measured. Predictions made earlier, with its ESR
+still unknown, came within 4%. The one made before its trace was taken said about 3.2 V p-p for the last row.
 The scope's own accuracy is about 3%.
 
 Bias, with the crystal out:
@@ -74,11 +75,32 @@ Bias, with the crystal out:
 
 - **Gain hardly matters to the swing.** The two transistors differ by 1 to 2%.
 - **The average is unexplained.** Changing about a dozen model values one at a time didn't account for it.
-- **The match implies a crystal ESR of 12 to 24 Ω.** A NanoVNA sweep will test that.
+- **The base resistance looks higher than the library's.** Circuits that match have 85 to 138 Ω; LTspice's
+  2N3904 has 20 Ω. This is inferred from the swing, not measured.
 - **Which transistor is which** is judged from the bias voltages; the parts aren't marked.
 
 The traces are in [bench/skywire.csv](bench/skywire.csv), already corrected for the 10x probe. The scope's
 own files give 1 ns between points at this setting; it is really 0.2 ns.
+
+### The crystal
+
+Measured with a NanoVNA by reflection (S11), 19.95 to 20.05 MHz: [bench/crystal.s1p](bench/crystal.s1p).
+
+| | Measured | First assumed |
+|---|---|---|
+| ESR | 14.3 Ω (14.1 to 14.6) | 30 Ω |
+| Series resonance | 19.9953 MHz | 19.993 MHz |
+| Cm | 10.6 to 11.0 fF | 15 fF |
+| Q | about 51,000 | 18,000 |
+
+The ranges depend on how the cable is accounted for. About 25 pF of cable and board wasn't calibrated out,
+so `kestrel xtal --fit` reports C0 as 29 pF. The crystal's own C0 is still a guess, 3 to 6 pF. 20 MHz
+corresponds to a load of about 19 pF.
+
+With this crystal, Kestrel puts the skywire oscillator at 19.9992 MHz with the probe on. That hasn't been
+measured yet.
+
+### The breadboard
 
 **The breadboard came first, and misled.** On a solderless breadboard the same circuit gave 3.08 V p-p with
 transistor A and 2.83 V with B, 3% and 9% below skywire. The meter read 5 pF and 15 pF too much across C1 and
@@ -182,12 +204,11 @@ Both use the same transistor model, so this says nothing about whether the model
 The version without R2 and the current mirror haven't been built.
 
 **The curve can't separate ESR from stray capacitance.** A 22 Ω crystal with 4 pF of stray at the
-base gives the same curve as 30 Ω with none, within 2%. A NanoVNA sweep of the crystal can tell
-them apart.
+base gives the same curve as 30 Ω with none, within 2%. The NanoVNA sweep settled the ESR.
 
 ## Next
 
-1. Sweep the crystal with the NanoVNA and fit it with `kestrel xtal --fit`. Expect 12 to 24 Ω.
+1. Measure the running frequency. Expect about 19.9992 MHz at 2.2 kΩ.
 2. Lift one end of R2 and repeat the same settings. Expect less swing at 2.2 kΩ and more at 10 kΩ.
 3. Build the mirror with 3.9 kΩ in series with a 100 kΩ pot for RREF. To measure the current, put 100 Ω
    in both mirror emitters and read the DC voltage across Q3's: 100 mV is 1 mA. In simulation this
@@ -204,6 +225,7 @@ From this folder, with Kestrel built or in `bin`:
     ..\..\bin\kestrel sweep circuit-no-r2.cir --at Y1 --probe e --vary RE=1.5k,2.2k,3.3k,4.7k,6.8k,10k,15k
     ..\..\bin\kestrel osc circuit-skywire.cir --at Y1 --probe e --set RE=5.1k --set Q1.BF=205
     python bench\tune.py ..\..\bin\kestrel
+    ..\..\bin\kestrel xtal --fit bench\crystal.s1p --mark 20Meg
     ..\..\bin\kestrel osc circuit-mirror.cir --at Y1 --probe "e,I(VM)" --set RREF=5.6k
 
 For the mirror, the average of I(VM) is the emitter current.
