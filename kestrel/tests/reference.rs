@@ -177,6 +177,28 @@ fn measures_crystals_from_a_sweep() {
         near("c0", r.c0, c0, 0.05);
     }
     assert!(fit::fit(&fit::touchstone(&sweep_file(21e6, 40.0, 15e-15, 4e-12)).unwrap()).is_err());
-    assert!(fit::touchstone("# HZ S RI R 50\n1 2 3").err().unwrap().contains("series"));
     assert!(fit::touchstone("# HZ Z RI R 50\n1 2 3").is_err());
+}
+
+/// The same crystals from reflection alone (.s1p), calibrated at the crystal.
+#[test]
+fn measures_crystals_from_reflection() {
+    for (fs, rm, cm, c0) in [(19.9932e6, 40.0, 15e-15, 4e-12), (19.9971e6, 12.0, 6e-15, 2.2e-12), (19.989e6, 50.0, 24e-15, 6.5e-12)] {
+        let mut s = String::from("# HZ S RI R 50\n");
+        for i in 0..401 {
+            let f = 19.97e6 + 70e3 * i as f64 / 400.0;
+            let w = 2.0 * PI * f;
+            let x = w / ((2.0 * PI * fs).powi(2) * cm) - 1.0 / (w * cm);
+            let d = rm * rm + x * x;
+            // (1 - 50Y) / (1 + 50Y)
+            let (g, b) = (50.0 * rm / d, 50.0 * (-x / d + w * c0));
+            let m = (1.0 + g).powi(2) + b * b;
+            s += &format!("{f:.0} {:.6} {:.6}\n", (1.0 - g * g - b * b) / m, -2.0 * b / m);
+        }
+        let r = fit::fit(&fit::touchstone(&s).unwrap()).unwrap();
+        near("fs", r.fs, fs, 1e-6);
+        near("rm", r.rm, rm, 0.02);
+        near("cm", r.cm, cm, 0.02);
+        near("c0", r.c0, c0, 0.03);
+    }
 }

@@ -14,7 +14,7 @@ const HELP: &str = "kestrel: circuit solver
   kestrel sweep circuit.cir --at Y1 --vary C1=22p,27p,33p     the same for every combination
   kestrel sweep circuit.cir --at Y1 --tol C1=5% --runs 500    the same for random parts
   kestrel xtal  20Meg CL=18p ESR=40 C0=4p Cm=15f     crystal datasheet values as L, C, R parts
-  kestrel xtal  --fit y1.s2p,y2.s2p --mark 20Meg     measure crystals from NanoVNA sweeps (or a folder)
+  kestrel xtal  --fit y1.s2p,y2.s2p --mark 20Meg     measure crystals from NanoVNA sweeps, .s1p or .s2p (or a folder)
 
 Options
   --set C1=33p     change a value first; also Q1.BF, Y1.ESR or a .param (repeat as needed)
@@ -301,9 +301,9 @@ fn measure(a: &Args, json: bool) -> Res<()> {
         let p = Path::new(&f);
         if p.is_dir() {
             let mut v: Vec<_> = std::fs::read_dir(p).map_err(|e| format!("{f}: {e}"))?.filter_map(|e| Some(e.ok()?.path()))
-                .filter(|p| p.extension().is_some_and(|x| x.eq_ignore_ascii_case("s2p"))).collect();
+                .filter(|p| p.extension().is_some_and(|x| x.eq_ignore_ascii_case("s2p") || x.eq_ignore_ascii_case("s1p"))).collect();
             v.sort();
-            if v.is_empty() { return Err(format!("{f}: no .s2p files")); }
+            if v.is_empty() { return Err(format!("{f}: no .s1p or .s2p files")); }
             files.extend(v);
         } else { files.push(p.into()); }
     }

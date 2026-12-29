@@ -1,6 +1,6 @@
-//! Crystal values from a network analyzer sweep through the crystal (in series between the two
-//! ports), saved as Touchstone .s2p. Reflection isn't used: over so narrow a sweep, a few degrees
-//! of cable look exactly like C0.
+//! Crystal values from a network analyzer sweep: through the crystal (in series between the two
+//! ports, .s2p), or reflected from it (port 1 to ground, .s1p). Over so narrow a sweep a few degrees
+//! of cable look exactly like C0, so a reflection sweep must be calibrated at the crystal itself.
 use crate::linalg::{c, Mat, C64};
 use crate::Res;
 use std::f64::consts::PI;
@@ -9,6 +9,8 @@ pub struct Sweep {
     pub f: Vec<f64>,
     pub s: Vec<C64>,
     pub z0: f64,
+    /// Reflection from a crystal to ground, rather than transmission through it.
+    pub reflect: bool,
 }
 
 pub fn touchstone(text: &str) -> Res<Sweep> {
@@ -34,13 +36,14 @@ pub fn touchstone(text: &str) -> Res<Sweep> {
         rows.push(v);
     }
     let n = rows.first().ok_or("no data")?.len();
-    if n == 3 { return Err("has reflection only (.s1p). Put the crystal in series between the ports and save .s2p: a reflection sweep can't tell C0 from cable length".into()); }
-    if n != 9 || rows.iter().any(|r| r.len() != n) { return Err("expected 9 numbers a line, as in a .s2p file".into()); }
+    if (n != 3 && n != 9) || rows.iter().any(|r| r.len() != n) { return Err("expected 3 numbers a line (.s1p) or 9 (.s2p)".into()); }
+    let reflect = n == 3;
+    let k = if reflect { 1 } else { 3 };
     let val = |a: f64, b: f64| match fmt.as_str() {
         "RI" => c(a, b),
         f => { let m = if f == "DB" { 10f64.powf(a / 20.0) } else { a }; let r = b * PI / 180.0; c(m * r.cos(), m * r.sin()) }
     };
-    Ok(Sweep { f: rows.iter().map(|r| r[0] * unit).collect(), s: rows.iter().map(|r| val(r[3], r[4])).collect(), z0 })
+    Ok(Sweep { f: rows.iter().map(|r| r[0] * unit).collect(), s: rows.iter().map(|r| val(r[k], r[k + 1])).collect(), z0, reflect })
 }
 
 #[derive(Debug, Clone)]
@@ -74,6 +77,10 @@ fn model(sw: &Sweep, p: &[f64; 5], base: f64, span: f64, f: f64) -> C64 {
     let x = (f - fs) * (f + fs) / (fs * fs) / (w * cm);
     let one = c(1.0, 0.0);
     let y = one / c(rm, x) + c(0.0, w * c0);
+    if sw.reflect {
+        let g = y * c(sw.z0, 0.0);
+        return (one - g) / (one + g);
+    }
     let g = y * c(2.0 * sw.z0, 0.0);
     g / (one + g) * c(p[4].cos(), p[4].sin())
 }
@@ -86,7 +93,7 @@ pub fn fit(sw: &Sweep) -> Res<Fit> {
     let span = hi - lo;
     // Series resonance: where the crystal conducts best.
     let one = c(1.0, 0.0);
-    let adm = |s: C64| s / (one - s) * c(0.5 / sw.z0, 0.0);
+    let adm = |s: C64| if sw.reflect { (one - s) / (one + s) * c(1.0 / sw.z0, 0.0) } else { s / (one - s) * c(0.5 / sw.z0, 0.0) };
     let y: Vec<f64> = sw.s.iter().map(|s| adm(*s).re).collect();
     let k = (0..n).filter(|&i| y[i].is_finite()).max_by(|&a, &b| y[a].total_cmp(&y[b])).ok_or("no usable points")?;
     if k < 2 || k + 3 > n { return Err(format!("the crystal's resonance isn't inside the sweep ({:.4} to {:.4} MHz)", lo / 1e6, hi / 1e6)); }
@@ -145,10 +152,11 @@ pub fn fit(sw: &Sweep) -> Res<Fit> {
     if !(fs > lo && fs < hi) || !(1e-17..1e-12).contains(&cm) || !(1e-13..1e-10).contains(&c0) || !(0.1..1e5).contains(&rm) || r.rms > 0.15 {
         return Err("this doesn't look like a crystal: check the calibration, the connections and the sweep range".into());
     }
-    let load = 2.0 * sw.z0;
+    let load = if sw.reflect { sw.z0 } else { 2.0 * sw.z0 };
     let width = (load + rm) / (2.0 * PI * lm);
     let step = span / (n - 1) as f64;
     if step > width / 4.0 { r.warnings.push(format!("points are {:.0} Hz apart and the peak is {:.0} Hz wide: narrow the sweep", step, width)); }
+    if sw.reflect { r.warnings.push("reflection sweep: C0 includes any cable or board not calibrated out".into()); }
     let fp = fs * (1.0 + cm / c0).sqrt();
     if fp > hi { r.warnings.push(format!("the parallel resonance ({:.4} MHz) is outside the sweep: C0 is less certain", fp / 1e6)); }
     if phase.abs() > 10.0 { r.warnings.push(format!("{phase:.0} degrees of leftover phase: calibrate with a through at the fixture")); }

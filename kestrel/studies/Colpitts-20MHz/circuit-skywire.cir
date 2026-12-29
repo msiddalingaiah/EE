@@ -1,0 +1,18 @@
+* 20 MHz crystal Colpitts as built over copper-clad board (skywire), with a 10x probe
+* The crystal ESR is tuned to one trace (transistor B, 2.2k), not measured
+V1 vcc 0 5
+CB vcc 0 15n
+R1 vcc b 100k
+R2 b 0 100k
+Y1 b 0 20Meg CL=18p ESR=21.6 C0=4.5p Cm=15f
+Q1 vcc b e 2N3904
+C1 b e 26p
+C2 e 0 26p
+RE e 0 2.2k
+* the probe: 10 Mohm and 11.2 pF
+RP e 0 10Meg
+CP e 0 11.2p
+* stray capacitance: estimates, not measured
+CSB b 0 2.5p
+CSE e 0 2.5p
+CSX b e 0.6p

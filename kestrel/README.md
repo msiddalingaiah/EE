@@ -45,6 +45,10 @@ state). The settled waveform is solved as a Fourier series with the frequency as
 4. Save each crystal as its own `.s2p` file, named to match a label on the part.
 5. `kestrel xtal --fit folder --mark 20Meg` lists them and prints a `Y` line for each.
 
+**With one port (S11),** connect the crystal from port 1 to ground and save `.s1p`. Calibrate open, short and
+load at the crystal's own connections: over so narrow a sweep, uncalibrated cable or board looks exactly
+like C0. Sweep 19.98 to 20.05 MHz.
+
 The marked frequency, and so CL, still carries the maker's tolerance. A measured crystal's own
 resonance is what the `Y` line reproduces, to within the analyzer's frequency accuracy.
 
